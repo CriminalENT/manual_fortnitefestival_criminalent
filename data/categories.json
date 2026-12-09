@@ -1,0 +1,10 @@
+{
+    "(Goal Information Item)": {
+        "hidden": true
+    },
+    "Instrument Sanity": {
+        "yaml_option": [
+            "instrument_sanity"
+        ]
+    }
+}

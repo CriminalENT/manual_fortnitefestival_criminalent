@@ -1,0 +1,3006 @@
+[
+    {
+        "count": 1,
+        "name": "Full Clear Chart",
+        "category": [
+            "(Full Clear Chart)"
+        ],
+        "progression_skip_balancing": true
+    },
+    {
+        "count": 1,
+        "name": "Kid Named Chaos",
+        "category": [
+            "(Traps)"
+        ],
+        "trap": true
+    },
+    {
+        "count": 1,
+        "name": "Tomato Thrown",
+        "category": [
+            "(Traps)"
+        ],
+        "trap": true
+    },
+    {
+        "count": 1,
+        "name": "aaaaAAAAAA (Falls off stage in autotune)",
+        "category": [
+            "(Traps)"
+        ],
+        "trap": true
+    },
+    {
+        "name": "2055 - Sleepy Hallow",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "Numbered Songs"
+        ],
+        "progression": true
+    },
+    {
+        "name": "500lbs - Lil Tecca",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "Numbered Songs"
+        ],
+        "progression": true
+    },
+    {
+        "name": "8-Bit Beat - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "Numbered Songs",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "A Bar Song - Shaboozey",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A"
+        ],
+        "progression": true
+    },
+    {
+        "name": "ABC - Jackson 5",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A"
+        ],
+        "progression": true
+    },
+    {
+        "name": "ACELERADA - sma$her & MXZI",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A"
+        ],
+        "progression": true
+    },
+    {
+        "name": "After Dark - Selectracks",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Ain't It Fun - Paramore",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Alien Boy - Oliver Tree",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A"
+        ],
+        "progression": true
+    },
+    {
+        "name": "All Hail The King - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "All My People - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "All The Stars - Kendrick Lamar ft. SZA",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A"
+        ],
+        "progression": true
+    },
+    {
+        "name": "American Idiot - Green Day",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Another Life - Motionless In White",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A"
+        ],
+        "progression": true
+    },
+    {
+        "name": "APT. - ROSE, Bruno Mars",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Astronaut In The Ocean",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "A"
+        ],
+        "progression": true
+    },
+    {
+        "name": "bad guy - Billie Eilish",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Barbarian - Juice WRLD",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Basket Case - Green Day",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Beautiful - Snoop Dogg ft. Pharrell & Uncle Charlie Wilson",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Before I Forget - Slipknot",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Best Buds - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Best of You - Foo Fighters",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Better Now - Post Malone",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Beyond the Flame - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Big Dawgs - Hanumankind ft. Kalmi",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Big Energy - Latto",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "BIRDS OF A FEATHER - Billie Eilish",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Black Beetles - Rae Sremmurd ft. Gucci Mane",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Black Hole Sun - Soundgarden",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Blinding Lights - The Weeknd",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Bloom - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Blue English - Vittorio Iannuucci, Federica Capretti",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Blueberry Faygo - Lil Mosey",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Born This Way - Lady Gaga",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Boulevard of Broken Dreams - Green Day",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Bounce Back - Big Sean",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Bouncin' Back - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Brace for Chaos - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Break From Toronto - PARTYNEXTDOOR",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Break The Curse - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Breaking Me - Topic w/ A7S",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Bruno-San's Theme - Bruno Mars",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Buddy Holly - Weezer",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Build It - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Built Together - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Bulls On Parade - Rage Against The Machine",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Bunny Bounce - Epic Games ft. Murda Beatz",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "bury a friend - Billie Eilish",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Butter Barn Hoedown - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "B",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "C.R.E.A.M. (Cash Rules Everything Around Me) - Wu-Tang Clan",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Californication - Red Hot Chili Peppers",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Can't Stop Me - Hits Over Time",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Cantina Band - John Williams & The London Symphony Orchestra",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Carry on Wayward Son - Kansas",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Cat's Prowl - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Champion - Fall Out Boy",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Change - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Changes - 2Pac ft. Talent",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Cherry Cordial - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Chrome Dome (Fortnite Rearrangement) - John Williams",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Clappiness - Mic Drop",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Closer - Ne-Yo",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Closer - The Chainsmokers ft. Halsey",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Come & Go - Juice WRLD w/ Marshmello",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Coral Chorus (Remix) - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Counting Stars - OneRepublic",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Crank That (Soulja Boy) - Soulja Boy Tell 'Em",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Crimson Barony - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "C",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Daisy 2.0 - Ashnikko ft. Hatsune Miku",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "DAKITI - Bad Bunny and Jhayco",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Dance Therapy - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Dancing in the Flames - The Weeknd",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Dark Horse - Katy Perry ft. Juicy J",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Dark Thoughts - Lil Tecca",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "dashstar VIP - Knock2",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Dawn Of A New Age - Jay Anderson, Mikhail Galkin",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Day 'N' Nite - Kid Cudi",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Dexting - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Dog Days Are Over - Florence + The Machine",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Don't Cross Me - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Doot Doot (67) - Skrilla",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Dragula - Rob Zombie",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Dreamer - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Drill Dark - Alt-Life Music",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "D"
+        ],
+        "progression": true
+    },
+    {
+        "name": "El Paletero - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "E",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "emo girl - mgk ft. WILLOW",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "E"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Empty Out Your Pockets - Juice WRLD",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "E"
+        ],
+        "progression": true
+    },
+    {
+        "name": "End of the Earth - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "E",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Espresso - Sabrina Carpenter",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "E"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Everlong - Foo Fighters",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "E"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Everybody Falls (Chill Mix) - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "E",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Eyes Closed - Imagine Dragons",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "E"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Faint - Linkin Park",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Fallen Stars - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Fancy - Bigger Story Music",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Fancy Feet (Remix) - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Feather - Sabrina Carpenter",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Feel Good Inc - Gorillaz",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Find the Fury - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Fire and Steel - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Fireball - Pitbull ft. John Ryan",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Firework - Katy Perry",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F"
+        ],
+        "progression": true
+    },
+    {
+        "name": "First Person - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Flickering Flame - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "For O.X.R.! - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Fortunes End - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Friday I'm In Love - The Cure",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Friendly Fire - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Fuel - Metallica",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F"
+        ],
+        "progression": true
+    },
+    {
+        "name": "FUTW (Vixi Solo Version) - LISA",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "F"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Gangnam Style - PSY",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Gasolina - Daddy Yankee",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G"
+        ],
+        "progression": true
+    },
+    {
+        "name": "get him back! - Olivia Rodrigo",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Get Jiggy - B Jack$, ZEDDY WILL",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Get Low - Lil Jon & The East Side Boyz ft. Ying Yang Twins",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Ghosts 'n' Stuff - deadmau5, Rob Swire",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Give It Away - Red Hot Chili Peppers",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Give Me Everything - Pitbull ft. Ne-Yo, Afrojack & Nayer",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Go With The Flow - Queens of the Stone Age",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G"
+        ],
+        "progression": true
+    },
+    {
+        "name": "good 4 u - Olivia Rodrigo",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Gorgeous - Doja Cat",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Gwenpool's Multiverse - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "G",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Heat Waves - Glass Animals",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "H"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Hey Brother - Avicii",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "H"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Hey Ya! - Outkast",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "H"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Highway Tune - Greta Van Fleet",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "H"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Hold Me Closer - Elton John & Britney Spears",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "H"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Holiday - Green Day",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "H"
+        ],
+        "progression": true
+    },
+    {
+        "name": "HUMBLE. - Kendrick Lamar",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "H"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Hysteria - Muse",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "H"
+        ],
+        "progression": true
+    },
+    {
+        "name": "i - Kendrick Lamar",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I"
+        ],
+        "progression": true
+    },
+    {
+        "name": "I Follow Rivers (The Magician Remix) - Lykke Li, The Magician",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I"
+        ],
+        "progression": true
+    },
+    {
+        "name": "I Love Rock & Roll - Joan Jett & The Blackhearts",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I"
+        ],
+        "progression": true
+    },
+    {
+        "name": "I Think I'm OKAY - mgk, YUNGBLUD & Travis Barker",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I"
+        ],
+        "progression": true
+    },
+    {
+        "name": "i walk this earth all by myself - EKKSTACY",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I"
+        ],
+        "progression": true
+    },
+    {
+        "name": "I'm a Winner - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "I'm the Visual - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "In My Room - Julia Wolf",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I"
+        ],
+        "progression": true
+    },
+    {
+        "name": "In The End - Linkin Park",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Insane in the Brain - Cypress Hill",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Instant Crush - Daft Punk ft. Julian Casablancas",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Into the Underworld - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "It Takes Two - Rob Base & DJ EZ ROCK",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "I"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Juicy - The Notorious B.I.G.",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "J"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Juno - Sabrina Carpenter",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "J"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Just A Holiday in Battlewood - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "J",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Keep Poppin - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "K",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Kids - MGMT",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "K"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Killing In The Name - Rage Against The Machine",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "K"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Kiss Me More - Doja Cat ft. SZA",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "K"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Kryptonite - 3 Doors Down",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "K"
+        ],
+        "progression": true
+    },
+    {
+        "name": "L'amour Cache - Gijs Knol",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "LA CHONA - LOS TUCANES DE TIJUANA",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Larry's Place - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Last Resort (2020) - Papa Roach",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Lean Back - Terror Squad ft. Remy & Fat Joe",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Lean Wit Me - Juice WRLD",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Leave The Door Open - Silk Sonic",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Less Than - Nine Inch Nails",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Let It Burn - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Let You Down - NF",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Lights, Camera, Action - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Like A G6 - Far East Movement ft. The Cataracs & Dev",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Limitless (Murda Beatz Remix) - Epic Games ft. Murda Beatz",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "London - Lil Uzi Vert",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "lonely - speaker knockerz",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Lord of the Wasteland - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Love Don't Cost A Thing - Jennifer Lopez",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Love Me - Lil Tecca",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Loves Like a Lady - Anthony Harrison",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Lucid Dreams - Juice WRLD",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Lucky Duck - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "LUNCH - Billie Eilish",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "L"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Magenta Ride - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "MAGICAL CURE! LOVE SHOT! - SAWTOWNE ft. Hatsune Miku",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Make It Known - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Make the Crowd Roar - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Maps - Maroon 5",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "March Of The Pigs - Nine Inch Nails",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Master of Puppets - Metallica",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Meet Me in the Middle - L1",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Memories - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Misery Business - Paramore",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Mister Papi - Bigger Story Music",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Mona Lisa - Mic Drop",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Mood - 24kGoldn ft. iann dior",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Move - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Move Like the Mist - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Mr. Brightside - The Killers",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Mun Ra - Sabotage & Insituto",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "my ex's best friend - mgk & blackbear",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "My Songs Know What You Did In The Dark (Light Em Up) - Fall Out Boy",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "My Sound - Almost Tomorrow",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "M"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Never Back Down - NickEh30",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "N"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Next Semester - Twenty One Pilots",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "N"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Night Roses Song - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "N",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Nightmare - Avenged Sevenfold",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "N"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Nightmares Choice - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "N",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "NO TRESPASSING - A$AP Rocky",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "N"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Nonsense - Sabrina Carpenter",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "N"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Not Without a Fight - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "N",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Nothing's Alright - WitchGang",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "N"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Notorious Thugs - The Notorious B.I.G.",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "N"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Numb - Linkin Park",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "N"
+        ],
+        "progression": true
+    },
+    {
+        "name": "OG (Future Remix) - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "O",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "On and On (Remix) - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "O",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "One - Metallica",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "O"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Orbital Overload - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "O",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Oxytocin - Billie Eilish",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "O"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Paradise City - Guns N' Roses",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P"
+        ],
+        "progression": true
+    },
+    {
+        "name": "parents - YUNGBLUD",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Party Like A Rock Star - Shop Boyz",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Pea Like Me - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Pick It Up (Remix) - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Pink Pony Club - Chappell Roan",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Poison - Bell Biv DeVoe",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Poker Face - Lady Gaga",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Pompeii - Bastille",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P"
+        ],
+        "progression": true
+    },
+    {
+        "name": "positions - Ariana Grande",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P"
+        ],
+        "progression": true
+    },
+    {
+        "name": "PPPP - TAK ft. Hatsune Miku and Kasane Teto",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Pumped Up Kicks - Foster The People",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "P"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Rain On Me - Lady Gaga & Ariana Grande",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Ready For It - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Regulate - Warren G ft. Nate Dogg",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Repeated Story - Hits Over Time",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Return of the Tiger - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Ride - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Ride Wit Me - Nelly ft. City Spud",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Robbery - Juice WRLD",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Rocket Man - Elton John",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Run It - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Run It Up - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Runamok - Tasty Bois (ft. Backchat)",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Runaway - WitchGang",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "R"
+        ],
+        "progression": true
+    },
+    {
+        "name": "S.O.M.P. - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Sa-Sen - MONT, Risa, Musashi",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Santeria - Sublime",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Save Your Tears - The Weeknd",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Say It Proud - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Short Skirt/Long Jacket - Cake",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Side To Side - Ariana Grande ft. Nicki Minaj",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Silly Bros - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Single Soon - Selena Gomez",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Sky Surfer (Neon Rush Remix) - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Smells Like Teen Spirit - Nirvana",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Snow (Hey Oh) - Red Hot Chili Peppers",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Sorry - Justin Bieber",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Sour n Sweet - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Spies (Marshmello Remix) - Epic Games ft. Marshmello",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Spies (Murda Beatz Remix) - Epic Games ft. Murda Beatz",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Star Wars Main Theme/March Of The Resistance (Fortnite Arrangement) - John Williams & The London Symphony Orchestra",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Stick Season - Noah Kahan",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Still Into You - Paramore",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Streets Ignite - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Sunflower - Spider-Man Into The Spider-Verse - Post Malone w/ Swae Lee",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Super Freak - Rick James",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Surround Sound - JID ft. 21 Savage & Baby Tate",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Survive the Night - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Sweet But Psycho - Ava Max",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Sweet Child O' Mine - Guns N' Roses",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Sweet Victory - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Swim Free - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Switch Up - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "S",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "t r a n s p a r e n t s o u l - WILLOW ft. Travis Barker",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Take Me Higher - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Take My Breath - The Weeknd",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Take On Me - a-ha",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Abominable - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "the boy is mine - Ariana Grande",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Claw - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Diary Of Jane - Breaking Benjamin",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Emptiness Machine - Linkin Park",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Future Me - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Hand That Feeds - Nine Inch Nails",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Hunting Ground - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Last Cavallard - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Night Porter - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Search - NF",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Spirit Realm - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "The Way I Are - Timbaland ft. Keri Hilson & D.O.E.",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "This Is How We Do It - Montell Jordan",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Through The Fire and Flames - DragonForce",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Timeless - WitchGang",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Touch the Sun - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Toxicity - System Of A Down",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Turn Up - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Tusa - Karol G ft. Nicki Minaj",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "tv off - Kendrick Lamar ft. Lefty Gunplay",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "T"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Unsainted - Slipknot",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "U"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Up From The Bottom - Linkin Park",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "U"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Uptown Funk - Mark Ronson ft. Bruno Mars",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "U"
+        ],
+        "progression": true
+    },
+    {
+        "name": "vampire - Olivia Rodrigo",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "V"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Way Too Fast - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "We Like To Party (The Vengabus) - Vengaboys",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Welcome to Paradise - Green Day",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Welcome To The Jungle - Guns N' Roses",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Wellerman - Sea Shanty",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "What Do You Mean - Justin Bieber",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "What I Got - Sublime",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "What's My Age Again? - blink-182",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "When I Come Around - Green Day",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "When I Let the Music Play - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Where My Wookies At? - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Wherever I May Roam - Metallica",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Who Let The Dogs Out - Baha Men",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Wild Ones - Flo Rida ft. Sia",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Winterfest Wish - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Woman - Doja Cat",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Work Work - Britney Spears",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "W"
+        ],
+        "progression": true
+    },
+    {
+        "name": "XO Tour Llif3 - Lil Uzi Vert",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "X"
+        ],
+        "progression": true
+    },
+    {
+        "name": "YOU DON'T KNOW WHAT YOU'VE GOT - blink-182",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "Y"
+        ],
+        "progression": true
+    },
+    {
+        "name": "You Oughta Know - Alanis Morissette",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "Y"
+        ],
+        "progression": true
+    },
+    {
+        "name": "You're All Mine - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "Y",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Young, Wild & Free - Snoop Dogg & Wiz Khalifa",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "Y"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Youngblood - 5 Seconds Of Summer",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "Y"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Your Love (9pm) - ATB, Topic, A7S",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "Y"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Your Universe - Epic Games",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "Y",
+            "Epic Games"
+        ],
+        "progression": true
+    },
+    {
+        "name": "Zombie - The Cranberries",
+        "count": 1,
+        "category": [
+            "(Songs)",
+            "Z"
+        ],
+        "progression": true
+    },
+    {
+        "count": 1,
+        "name": "Goal Song",
+        "category": [
+            "(Goal Information Item)"
+        ],
+        "filler": true
+    }
+]

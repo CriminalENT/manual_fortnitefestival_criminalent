@@ -1,0 +1,9 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.events.schema.json",
+    "data": [
+        {
+            "name": "Goal Amount Reached",
+            "requires": "|Full Clear Chart|"
+        }
+    ]
+}

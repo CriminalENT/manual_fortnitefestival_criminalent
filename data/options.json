@@ -1,0 +1,10 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.options.schema.json",
+    "_comment": "All of this manual's options are defined in hooks/Options.py",
+    "core": {
+        "death_link": {
+            "default": false
+        }
+    },
+    "user": {}
+}

@@ -1,0 +1,356 @@
+#$game=fortnitefestival
+#$creator=criminalent
+#$filler_item_name=500 V-Bucks
+#$musicSheet=Full Clear Chart
+#$traps=Kid Named Chaos, Tomato Thrown, aaaaAAAAAA (Falls off stage in autotune)
+#$asciiTest=2
+#$sort_disable=yes
+#$sheetAmount=250
+#$epic_marker=Epic Games
+#$debug=absolutely
+
+##Numbered Songs
+2055 - Sleepy Hallow
+500lbs - Lil Tecca
+8-Bit Beat - Epic Games
+##A
+A Bar Song - Shaboozey
+ABC - Jackson 5
+ACELERADA - sma$her & MXZI
+After Dark - Selectracks
+Ain't It Fun - Paramore
+Alien Boy - Oliver Tree
+All Hail The King - Epic Games
+All My People - Epic Games
+All The Stars - Kendrick Lamar ft. SZA
+American Idiot - Green Day
+Another Life - Motionless In White
+APT. - ROSE, Bruno Mars
+Astronaut In The Ocean
+##B
+bad guy - Billie Eilish
+Barbarian - Juice WRLD
+Basket Case - Green Day
+Beautiful - Snoop Dogg ft. Pharrell & Uncle Charlie Wilson
+Before I Forget - Slipknot
+Best Buds - Epic Games
+Best of You - Foo Fighters
+Better Now - Post Malone
+Beyond the Flame - Epic Games
+Big Dawgs - Hanumankind ft. Kalmi
+Big Energy - Latto
+BIRDS OF A FEATHER - Billie Eilish
+Black Beetles - Rae Sremmurd ft. Gucci Mane
+Black Hole Sun - Soundgarden
+Blinding Lights - The Weeknd
+Bloom - Epic Games
+Blue English - Vittorio Iannuucci, Federica Capretti
+Blueberry Faygo - Lil Mosey
+Born This Way - Lady Gaga
+Boulevard of Broken Dreams - Green Day
+Bounce Back - Big Sean
+Bouncin' Back - Epic Games
+Brace for Chaos - Epic Games
+Break From Toronto - PARTYNEXTDOOR
+Break The Curse - Epic Games
+Breaking Me - Topic w/ A7S
+Bruno-San's Theme - Bruno Mars
+Buddy Holly - Weezer
+Build It - Epic Games
+Built Together - Epic Games
+Bulls On Parade - Rage Against The Machine
+Bunny Bounce - Epic Games ft. Murda Beatz
+bury a friend - Billie Eilish
+Butter Barn Hoedown - Epic Games
+##C
+C.R.E.A.M. (Cash Rules Everything Around Me) - Wu-Tang Clan
+Californication - Red Hot Chili Peppers
+Can't Stop Me - Hits Over Time
+Cantina Band - John Williams & The London Symphony Orchestra
+Carry on Wayward Son - Kansas
+Cat's Prowl - Epic Games
+Champion - Fall Out Boy
+Change - Epic Games
+Changes - 2Pac ft. Talent
+Cherry Cordial - Epic Games
+Chrome Dome (Fortnite Rearrangement) - John Williams
+Clappiness - Mic Drop
+Closer - Ne-Yo
+Closer - The Chainsmokers ft. Halsey
+Come & Go - Juice WRLD w/ Marshmello
+Coral Chorus (Remix) - Epic Games
+Counting Stars - OneRepublic
+Crank That (Soulja Boy) - Soulja Boy Tell 'Em
+Crimson Barony - Epic Games
+##D
+Daisy 2.0 - Ashnikko ft. Hatsune Miku
+DAKITI - Bad Bunny and Jhayco
+Dance Therapy - Epic Games
+Dancing in the Flames - The Weeknd
+Dark Horse - Katy Perry ft. Juicy J
+Dark Thoughts - Lil Tecca
+dashstar VIP - Knock2
+Dawn Of A New Age - Jay Anderson, Mikhail Galkin
+Day 'N' Nite - Kid Cudi
+Dexting - Epic Games
+Dog Days Are Over - Florence + The Machine
+Don't Cross Me - Epic Games
+Doot Doot (67) - Skrilla
+Dragula - Rob Zombie
+Dreamer - Epic Games
+Drill Dark - Alt-Life Music
+##E
+El Paletero - Epic Games
+emo girl - mgk ft. WILLOW
+Empty Out Your Pockets - Juice WRLD
+End of the Earth - Epic Games
+Espresso - Sabrina Carpenter
+Everlong - Foo Fighters
+Everybody Falls (Chill Mix) - Epic Games
+Eyes Closed - Imagine Dragons
+##F
+Faint - Linkin Park
+Fallen Stars - Epic Games
+Fancy - Bigger Story Music
+Fancy Feet (Remix) - Epic Games
+Feather - Sabrina Carpenter
+Feel Good Inc - Gorillaz
+Find the Fury - Epic Games
+Fire and Steel - Epic Games
+Fireball - Pitbull ft. John Ryan
+Firework - Katy Perry
+First Person - Epic Games
+Flickering Flame - Epic Games
+For O.X.R.! - Epic Games
+Fortunes End - Epic Games
+Friday I'm In Love - The Cure
+Friendly Fire - Epic Games
+Fuel - Metallica
+FUTW (Vixi Solo Version) - LISA
+##G
+Gangnam Style - PSY
+Gasolina - Daddy Yankee
+get him back! - Olivia Rodrigo
+Get Jiggy - B Jack$, ZEDDY WILL
+Get Low - Lil Jon & The East Side Boyz ft. Ying Yang Twins
+Ghosts 'n' Stuff - deadmau5, Rob Swire
+Give It Away - Red Hot Chili Peppers
+Give Me Everything - Pitbull ft. Ne-Yo, Afrojack & Nayer
+Go With The Flow - Queens of the Stone Age
+good 4 u - Olivia Rodrigo
+Gorgeous - Doja Cat
+Gwenpool's Multiverse - Epic Games
+##H
+Heat Waves - Glass Animals
+Hey Brother - Avicii
+Hey Ya! - Outkast
+Highway Tune - Greta Van Fleet
+Hold Me Closer - Elton John & Britney Spears
+Holiday - Green Day
+HUMBLE. - Kendrick Lamar
+Hysteria - Muse
+##I
+i - Kendrick Lamar
+I Follow Rivers (The Magician Remix) - Lykke Li, The Magician
+I Love Rock & Roll - Joan Jett & The Blackhearts
+I Think I'm OKAY - mgk, YUNGBLUD & Travis Barker
+i walk this earth all by myself - EKKSTACY
+I'm a Winner - Epic Games
+I'm the Visual - Epic Games
+In My Room - Julia Wolf
+In The End - Linkin Park
+Insane in the Brain - Cypress Hill
+Instant Crush - Daft Punk ft. Julian Casablancas
+Into the Underworld - Epic Games
+It Takes Two - Rob Base & DJ EZ ROCK
+##J
+Juicy - The Notorious B.I.G.
+Juno - Sabrina Carpenter
+Just A Holiday in Battlewood - Epic Games
+##K
+Keep Poppin - Epic Games
+Kids - MGMT
+Killing In The Name - Rage Against The Machine
+Kiss Me More - Doja Cat ft. SZA
+Kryptonite - 3 Doors Down
+##L
+L'amour Cache - Gijs Knol
+LA CHONA - LOS TUCANES DE TIJUANA
+Larry's Place - Epic Games
+Last Resort (2020) - Papa Roach
+Lean Back - Terror Squad ft. Remy & Fat Joe
+Lean Wit Me - Juice WRLD
+Leave The Door Open - Silk Sonic
+Less Than - Nine Inch Nails
+Let It Burn - Epic Games
+Let You Down - NF
+Lights, Camera, Action - Epic Games
+Like A G6 - Far East Movement ft. The Cataracs & Dev
+Limitless (Murda Beatz Remix) - Epic Games ft. Murda Beatz
+London - Lil Uzi Vert
+lonely - speaker knockerz
+Lord of the Wasteland - Epic Games
+Love Don't Cost A Thing - Jennifer Lopez
+Love Me - Lil Tecca
+Loves Like a Lady - Anthony Harrison
+Lucid Dreams - Juice WRLD
+Lucky Duck - Epic Games
+LUNCH - Billie Eilish
+##M
+Magenta Ride - Epic Games
+MAGICAL CURE! LOVE SHOT! - SAWTOWNE ft. Hatsune Miku
+Make It Known - Epic Games
+Make the Crowd Roar - Epic Games
+Maps - Maroon 5
+March Of The Pigs - Nine Inch Nails
+Master of Puppets - Metallica
+Meet Me in the Middle - L1
+Memories - Epic Games
+Misery Business - Paramore
+Mister Papi - Bigger Story Music
+Mona Lisa - Mic Drop
+Mood - 24kGoldn ft. iann dior
+Move - Epic Games
+Move Like the Mist - Epic Games
+Mr. Brightside - The Killers
+Mun Ra - Sabotage & Insituto
+my ex's best friend - mgk & blackbear
+My Songs Know What You Did In The Dark (Light Em Up) - Fall Out Boy
+My Sound - Almost Tomorrow
+##N
+Never Back Down - NickEh30
+Next Semester - Twenty One Pilots
+Night Roses Song - Epic Games
+Nightmare - Avenged Sevenfold
+Nightmares Choice - Epic Games
+NO TRESPASSING - A$AP Rocky
+Nonsense - Sabrina Carpenter
+Not Without a Fight - Epic Games
+Nothing's Alright - WitchGang
+Notorious Thugs - The Notorious B.I.G.
+Numb - Linkin Park
+##O
+OG (Future Remix) - Epic Games
+On and On (Remix) - Epic Games
+One - Metallica
+Orbital Overload - Epic Games
+Oxytocin - Billie Eilish
+##P
+Paradise City - Guns N' Roses
+parents - YUNGBLUD
+Party Like A Rock Star - Shop Boyz
+Pea Like Me - Epic Games
+Pick It Up (Remix) - Epic Games
+Pink Pony Club - Chappell Roan
+Poison - Bell Biv DeVoe
+Poker Face - Lady Gaga
+Pompeii - Bastille
+positions - Ariana Grande
+PPPP - TAK ft. Hatsune Miku and Kasane Teto
+Pumped Up Kicks - Foster The People
+##R
+Rain On Me - Lady Gaga & Ariana Grande
+Ready For It - Epic Games
+Regulate - Warren G ft. Nate Dogg
+Repeated Story - Hits Over Time
+Return of the Tiger - Epic Games
+Ride - Epic Games
+Ride Wit Me - Nelly ft. City Spud
+Robbery - Juice WRLD
+Rocket Man - Elton John
+Run It - Epic Games
+Run It Up - Epic Games
+Runamok - Tasty Bois (ft. Backchat)
+Runaway - WitchGang
+##S
+S.O.M.P. - Epic Games
+Sa-Sen - MONT, Risa, Musashi
+Santeria - Sublime
+Save Your Tears - The Weeknd
+Say It Proud - Epic Games
+Short Skirt/Long Jacket - Cake
+Side To Side - Ariana Grande ft. Nicki Minaj
+Silly Bros - Epic Games
+Single Soon - Selena Gomez
+Sky Surfer (Neon Rush Remix) - Epic Games
+Smells Like Teen Spirit - Nirvana
+Snow (Hey Oh) - Red Hot Chili Peppers
+Sorry - Justin Bieber
+Sour n Sweet - Epic Games
+Spies (Marshmello Remix) - Epic Games ft. Marshmello
+Spies (Murda Beatz Remix) - Epic Games ft. Murda Beatz
+Star Wars Main Theme/March Of The Resistance (Fortnite Arrangement) - John Williams & The London Symphony Orchestra
+Stick Season - Noah Kahan
+Still Into You - Paramore
+Streets Ignite - Epic Games
+Sunflower - Spider-Man Into The Spider-Verse - Post Malone w/ Swae Lee
+Super Freak - Rick James
+Surround Sound - JID ft. 21 Savage & Baby Tate
+Survive the Night - Epic Games
+Sweet But Psycho - Ava Max
+Sweet Child O' Mine - Guns N' Roses
+Sweet Victory - Epic Games
+Swim Free - Epic Games
+Switch Up - Epic Games
+##T
+t r a n s p a r e n t s o u l - WILLOW ft. Travis Barker
+Take Me Higher - Epic Games
+Take My Breath - The Weeknd
+Take On Me - a-ha
+The Abominable - Epic Games
+the boy is mine - Ariana Grande
+The Claw - Epic Games
+The Diary Of Jane - Breaking Benjamin
+The Emptiness Machine - Linkin Park
+The Future Me - Epic Games
+The Hand That Feeds - Nine Inch Nails
+The Hunting Ground - Epic Games
+The Last Cavallard - Epic Games
+The Night Porter - Epic Games
+The Search - NF
+The Spirit Realm - Epic Games
+The Way I Are - Timbaland ft. Keri Hilson & D.O.E.
+This Is How We Do It - Montell Jordan
+Through The Fire and Flames - DragonForce
+Timeless - WitchGang
+Touch the Sun - Epic Games
+Toxicity - System Of A Down
+Turn Up - Epic Games
+Tusa - Karol G ft. Nicki Minaj
+tv off - Kendrick Lamar ft. Lefty Gunplay
+##U
+Unsainted - Slipknot
+Up From The Bottom - Linkin Park
+Uptown Funk - Mark Ronson ft. Bruno Mars
+##V
+vampire - Olivia Rodrigo
+##W
+Way Too Fast - Epic Games
+We Like To Party (The Vengabus) - Vengaboys
+Welcome to Paradise - Green Day
+Welcome To The Jungle - Guns N' Roses
+Wellerman - Sea Shanty
+What Do You Mean - Justin Bieber
+What I Got - Sublime
+What's My Age Again? - blink-182
+When I Come Around - Green Day
+When I Let the Music Play - Epic Games
+Where My Wookies At? - Epic Games
+Wherever I May Roam - Metallica
+Who Let The Dogs Out - Baha Men
+Wild Ones - Flo Rida ft. Sia
+Winterfest Wish - Epic Games
+Woman - Doja Cat
+Work Work - Britney Spears
+##X
+XO Tour Llif3 - Lil Uzi Vert
+##Y
+YOU DON'T KNOW WHAT YOU'VE GOT - blink-182
+You Oughta Know - Alanis Morissette
+You're All Mine - Epic Games
+Young, Wild & Free - Snoop Dogg & Wiz Khalifa
+Youngblood - 5 Seconds Of Summer
+Your Love (9pm) - ATB, Topic, A7S
+Your Universe - Epic Games
+##Z
+Zombie - The Cranberries

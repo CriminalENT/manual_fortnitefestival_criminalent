@@ -1,0 +1,5298 @@
+[
+    {
+        "name": "Finished Goal Song",
+        "category": [],
+        "requires": "|Goal Amount Reached|",
+        "victory": true
+    },
+    {
+        "name": "2055 - Sleepy Hallow - Song Clear",
+        "category": [
+            "(Song List)",
+            "Numbered Songs"
+        ],
+        "requires": "|2055 - Sleepy Hallow|"
+    },
+    {
+        "name": "2055 - Sleepy Hallow - Song Start",
+        "category": [
+            "(Song List)",
+            "Numbered Songs"
+        ],
+        "requires": "|2055 - Sleepy Hallow|"
+    },
+    {
+        "name": "500lbs - Lil Tecca - Song Clear",
+        "category": [
+            "(Song List)",
+            "Numbered Songs"
+        ],
+        "requires": "|500lbs - Lil Tecca|"
+    },
+    {
+        "name": "500lbs - Lil Tecca - Song Start",
+        "category": [
+            "(Song List)",
+            "Numbered Songs"
+        ],
+        "requires": "|500lbs - Lil Tecca|"
+    },
+    {
+        "name": "8-Bit Beat - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "Numbered Songs",
+            "Epic Games"
+        ],
+        "requires": "|8-Bit Beat - Epic Games|"
+    },
+    {
+        "name": "8-Bit Beat - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "Numbered Songs",
+            "Epic Games"
+        ],
+        "requires": "|8-Bit Beat - Epic Games|"
+    },
+    {
+        "name": "A Bar Song - Shaboozey - Song Clear",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|A Bar Song - Shaboozey|"
+    },
+    {
+        "name": "A Bar Song - Shaboozey - Song Start",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|A Bar Song - Shaboozey|"
+    },
+    {
+        "name": "ABC - Jackson 5 - Song Clear",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|ABC - Jackson 5|"
+    },
+    {
+        "name": "ABC - Jackson 5 - Song Start",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|ABC - Jackson 5|"
+    },
+    {
+        "name": "ACELERADA - sma$her & MXZI - Song Clear",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|ACELERADA - sma$her & MXZI|"
+    },
+    {
+        "name": "ACELERADA - sma$her & MXZI - Song Start",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|ACELERADA - sma$her & MXZI|"
+    },
+    {
+        "name": "After Dark - Selectracks - Song Clear",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|After Dark - Selectracks|"
+    },
+    {
+        "name": "After Dark - Selectracks - Song Start",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|After Dark - Selectracks|"
+    },
+    {
+        "name": "Ain't It Fun - Paramore - Song Clear",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|Ain't It Fun - Paramore|"
+    },
+    {
+        "name": "Ain't It Fun - Paramore - Song Start",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|Ain't It Fun - Paramore|"
+    },
+    {
+        "name": "Alien Boy - Oliver Tree - Song Clear",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|Alien Boy - Oliver Tree|"
+    },
+    {
+        "name": "Alien Boy - Oliver Tree - Song Start",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|Alien Boy - Oliver Tree|"
+    },
+    {
+        "name": "All Hail The King - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "A",
+            "Epic Games"
+        ],
+        "requires": "|All Hail The King - Epic Games|"
+    },
+    {
+        "name": "All Hail The King - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "A",
+            "Epic Games"
+        ],
+        "requires": "|All Hail The King - Epic Games|"
+    },
+    {
+        "name": "All My People - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "A",
+            "Epic Games"
+        ],
+        "requires": "|All My People - Epic Games|"
+    },
+    {
+        "name": "All My People - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "A",
+            "Epic Games"
+        ],
+        "requires": "|All My People - Epic Games|"
+    },
+    {
+        "name": "All The Stars - Kendrick Lamar ft. SZA - Song Clear",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|All The Stars - Kendrick Lamar ft. SZA|"
+    },
+    {
+        "name": "All The Stars - Kendrick Lamar ft. SZA - Song Start",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|All The Stars - Kendrick Lamar ft. SZA|"
+    },
+    {
+        "name": "American Idiot - Green Day - Song Clear",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|American Idiot - Green Day|"
+    },
+    {
+        "name": "American Idiot - Green Day - Song Start",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|American Idiot - Green Day|"
+    },
+    {
+        "name": "Another Life - Motionless In White - Song Clear",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|Another Life - Motionless In White|"
+    },
+    {
+        "name": "Another Life - Motionless In White - Song Start",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|Another Life - Motionless In White|"
+    },
+    {
+        "name": "APT. - ROSE, Bruno Mars - Song Clear",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|APT. - ROSE, Bruno Mars|"
+    },
+    {
+        "name": "APT. - ROSE, Bruno Mars - Song Start",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|APT. - ROSE, Bruno Mars|"
+    },
+    {
+        "name": "Astronaut In The Ocean - Song Clear",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|Astronaut In The Ocean|"
+    },
+    {
+        "name": "Astronaut In The Ocean - Song Start",
+        "category": [
+            "(Song List)",
+            "A"
+        ],
+        "requires": "|Astronaut In The Ocean|"
+    },
+    {
+        "name": "bad guy - Billie Eilish - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|bad guy - Billie Eilish|"
+    },
+    {
+        "name": "bad guy - Billie Eilish - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|bad guy - Billie Eilish|"
+    },
+    {
+        "name": "Barbarian - Juice WRLD - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Barbarian - Juice WRLD|"
+    },
+    {
+        "name": "Barbarian - Juice WRLD - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Barbarian - Juice WRLD|"
+    },
+    {
+        "name": "Basket Case - Green Day - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Basket Case - Green Day|"
+    },
+    {
+        "name": "Basket Case - Green Day - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Basket Case - Green Day|"
+    },
+    {
+        "name": "Beautiful - Snoop Dogg ft. Pharrell & Uncle Charlie Wilson - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Beautiful - Snoop Dogg ft. Pharrell & Uncle Charlie Wilson|"
+    },
+    {
+        "name": "Beautiful - Snoop Dogg ft. Pharrell & Uncle Charlie Wilson - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Beautiful - Snoop Dogg ft. Pharrell & Uncle Charlie Wilson|"
+    },
+    {
+        "name": "Before I Forget - Slipknot - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Before I Forget - Slipknot|"
+    },
+    {
+        "name": "Before I Forget - Slipknot - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Before I Forget - Slipknot|"
+    },
+    {
+        "name": "Best Buds - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Best Buds - Epic Games|"
+    },
+    {
+        "name": "Best Buds - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Best Buds - Epic Games|"
+    },
+    {
+        "name": "Best of You - Foo Fighters - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Best of You - Foo Fighters|"
+    },
+    {
+        "name": "Best of You - Foo Fighters - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Best of You - Foo Fighters|"
+    },
+    {
+        "name": "Better Now - Post Malone - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Better Now - Post Malone|"
+    },
+    {
+        "name": "Better Now - Post Malone - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Better Now - Post Malone|"
+    },
+    {
+        "name": "Beyond the Flame - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Beyond the Flame - Epic Games|"
+    },
+    {
+        "name": "Beyond the Flame - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Beyond the Flame - Epic Games|"
+    },
+    {
+        "name": "Big Dawgs - Hanumankind ft. Kalmi - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Big Dawgs - Hanumankind ft. Kalmi|"
+    },
+    {
+        "name": "Big Dawgs - Hanumankind ft. Kalmi - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Big Dawgs - Hanumankind ft. Kalmi|"
+    },
+    {
+        "name": "Big Energy - Latto - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Big Energy - Latto|"
+    },
+    {
+        "name": "Big Energy - Latto - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Big Energy - Latto|"
+    },
+    {
+        "name": "BIRDS OF A FEATHER - Billie Eilish - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|BIRDS OF A FEATHER - Billie Eilish|"
+    },
+    {
+        "name": "BIRDS OF A FEATHER - Billie Eilish - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|BIRDS OF A FEATHER - Billie Eilish|"
+    },
+    {
+        "name": "Black Beetles - Rae Sremmurd ft. Gucci Mane - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Black Beetles - Rae Sremmurd ft. Gucci Mane|"
+    },
+    {
+        "name": "Black Beetles - Rae Sremmurd ft. Gucci Mane - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Black Beetles - Rae Sremmurd ft. Gucci Mane|"
+    },
+    {
+        "name": "Black Hole Sun - Soundgarden - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Black Hole Sun - Soundgarden|"
+    },
+    {
+        "name": "Black Hole Sun - Soundgarden - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Black Hole Sun - Soundgarden|"
+    },
+    {
+        "name": "Blinding Lights - The Weeknd - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Blinding Lights - The Weeknd|"
+    },
+    {
+        "name": "Blinding Lights - The Weeknd - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Blinding Lights - The Weeknd|"
+    },
+    {
+        "name": "Bloom - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Bloom - Epic Games|"
+    },
+    {
+        "name": "Bloom - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Bloom - Epic Games|"
+    },
+    {
+        "name": "Blue English - Vittorio Iannuucci, Federica Capretti - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Blue English - Vittorio Iannuucci, Federica Capretti|"
+    },
+    {
+        "name": "Blue English - Vittorio Iannuucci, Federica Capretti - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Blue English - Vittorio Iannuucci, Federica Capretti|"
+    },
+    {
+        "name": "Blueberry Faygo - Lil Mosey - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Blueberry Faygo - Lil Mosey|"
+    },
+    {
+        "name": "Blueberry Faygo - Lil Mosey - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Blueberry Faygo - Lil Mosey|"
+    },
+    {
+        "name": "Born This Way - Lady Gaga - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Born This Way - Lady Gaga|"
+    },
+    {
+        "name": "Born This Way - Lady Gaga - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Born This Way - Lady Gaga|"
+    },
+    {
+        "name": "Boulevard of Broken Dreams - Green Day - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Boulevard of Broken Dreams - Green Day|"
+    },
+    {
+        "name": "Boulevard of Broken Dreams - Green Day - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Boulevard of Broken Dreams - Green Day|"
+    },
+    {
+        "name": "Bounce Back - Big Sean - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Bounce Back - Big Sean|"
+    },
+    {
+        "name": "Bounce Back - Big Sean - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Bounce Back - Big Sean|"
+    },
+    {
+        "name": "Bouncin' Back - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Bouncin' Back - Epic Games|"
+    },
+    {
+        "name": "Bouncin' Back - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Bouncin' Back - Epic Games|"
+    },
+    {
+        "name": "Brace for Chaos - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Brace for Chaos - Epic Games|"
+    },
+    {
+        "name": "Brace for Chaos - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Brace for Chaos - Epic Games|"
+    },
+    {
+        "name": "Break From Toronto - PARTYNEXTDOOR - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Break From Toronto - PARTYNEXTDOOR|"
+    },
+    {
+        "name": "Break From Toronto - PARTYNEXTDOOR - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Break From Toronto - PARTYNEXTDOOR|"
+    },
+    {
+        "name": "Break The Curse - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Break The Curse - Epic Games|"
+    },
+    {
+        "name": "Break The Curse - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Break The Curse - Epic Games|"
+    },
+    {
+        "name": "Breaking Me - Topic w/ A7S - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Breaking Me - Topic w/ A7S|"
+    },
+    {
+        "name": "Breaking Me - Topic w/ A7S - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Breaking Me - Topic w/ A7S|"
+    },
+    {
+        "name": "Bruno-San's Theme - Bruno Mars - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Bruno-San's Theme - Bruno Mars|"
+    },
+    {
+        "name": "Bruno-San's Theme - Bruno Mars - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Bruno-San's Theme - Bruno Mars|"
+    },
+    {
+        "name": "Buddy Holly - Weezer - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Buddy Holly - Weezer|"
+    },
+    {
+        "name": "Buddy Holly - Weezer - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Buddy Holly - Weezer|"
+    },
+    {
+        "name": "Build It - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Build It - Epic Games|"
+    },
+    {
+        "name": "Build It - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Build It - Epic Games|"
+    },
+    {
+        "name": "Built Together - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Built Together - Epic Games|"
+    },
+    {
+        "name": "Built Together - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Built Together - Epic Games|"
+    },
+    {
+        "name": "Bulls On Parade - Rage Against The Machine - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Bulls On Parade - Rage Against The Machine|"
+    },
+    {
+        "name": "Bulls On Parade - Rage Against The Machine - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|Bulls On Parade - Rage Against The Machine|"
+    },
+    {
+        "name": "Bunny Bounce - Epic Games ft. Murda Beatz - Song Clear",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Bunny Bounce - Epic Games ft. Murda Beatz|"
+    },
+    {
+        "name": "Bunny Bounce - Epic Games ft. Murda Beatz - Song Start",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Bunny Bounce - Epic Games ft. Murda Beatz|"
+    },
+    {
+        "name": "bury a friend - Billie Eilish - Song Clear",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|bury a friend - Billie Eilish|"
+    },
+    {
+        "name": "bury a friend - Billie Eilish - Song Start",
+        "category": [
+            "(Song List)",
+            "B"
+        ],
+        "requires": "|bury a friend - Billie Eilish|"
+    },
+    {
+        "name": "Butter Barn Hoedown - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Butter Barn Hoedown - Epic Games|"
+    },
+    {
+        "name": "Butter Barn Hoedown - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "B",
+            "Epic Games"
+        ],
+        "requires": "|Butter Barn Hoedown - Epic Games|"
+    },
+    {
+        "name": "C.R.E.A.M. (Cash Rules Everything Around Me) - Wu-Tang Clan - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|C.R.E.A.M. (Cash Rules Everything Around Me) - Wu-Tang Clan|"
+    },
+    {
+        "name": "C.R.E.A.M. (Cash Rules Everything Around Me) - Wu-Tang Clan - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|C.R.E.A.M. (Cash Rules Everything Around Me) - Wu-Tang Clan|"
+    },
+    {
+        "name": "Californication - Red Hot Chili Peppers - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Californication - Red Hot Chili Peppers|"
+    },
+    {
+        "name": "Californication - Red Hot Chili Peppers - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Californication - Red Hot Chili Peppers|"
+    },
+    {
+        "name": "Can't Stop Me - Hits Over Time - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Can't Stop Me - Hits Over Time|"
+    },
+    {
+        "name": "Can't Stop Me - Hits Over Time - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Can't Stop Me - Hits Over Time|"
+    },
+    {
+        "name": "Cantina Band - John Williams & The London Symphony Orchestra - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Cantina Band - John Williams & The London Symphony Orchestra|"
+    },
+    {
+        "name": "Cantina Band - John Williams & The London Symphony Orchestra - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Cantina Band - John Williams & The London Symphony Orchestra|"
+    },
+    {
+        "name": "Carry on Wayward Son - Kansas - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Carry on Wayward Son - Kansas|"
+    },
+    {
+        "name": "Carry on Wayward Son - Kansas - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Carry on Wayward Son - Kansas|"
+    },
+    {
+        "name": "Cat's Prowl - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "C",
+            "Epic Games"
+        ],
+        "requires": "|Cat's Prowl - Epic Games|"
+    },
+    {
+        "name": "Cat's Prowl - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "C",
+            "Epic Games"
+        ],
+        "requires": "|Cat's Prowl - Epic Games|"
+    },
+    {
+        "name": "Champion - Fall Out Boy - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Champion - Fall Out Boy|"
+    },
+    {
+        "name": "Champion - Fall Out Boy - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Champion - Fall Out Boy|"
+    },
+    {
+        "name": "Change - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "C",
+            "Epic Games"
+        ],
+        "requires": "|Change - Epic Games|"
+    },
+    {
+        "name": "Change - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "C",
+            "Epic Games"
+        ],
+        "requires": "|Change - Epic Games|"
+    },
+    {
+        "name": "Changes - 2Pac ft. Talent - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Changes - 2Pac ft. Talent|"
+    },
+    {
+        "name": "Changes - 2Pac ft. Talent - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Changes - 2Pac ft. Talent|"
+    },
+    {
+        "name": "Cherry Cordial - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "C",
+            "Epic Games"
+        ],
+        "requires": "|Cherry Cordial - Epic Games|"
+    },
+    {
+        "name": "Cherry Cordial - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "C",
+            "Epic Games"
+        ],
+        "requires": "|Cherry Cordial - Epic Games|"
+    },
+    {
+        "name": "Chrome Dome (Fortnite Rearrangement) - John Williams - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Chrome Dome (Fortnite Rearrangement) - John Williams|"
+    },
+    {
+        "name": "Chrome Dome (Fortnite Rearrangement) - John Williams - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Chrome Dome (Fortnite Rearrangement) - John Williams|"
+    },
+    {
+        "name": "Clappiness - Mic Drop - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Clappiness - Mic Drop|"
+    },
+    {
+        "name": "Clappiness - Mic Drop - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Clappiness - Mic Drop|"
+    },
+    {
+        "name": "Closer - Ne-Yo - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Closer - Ne-Yo|"
+    },
+    {
+        "name": "Closer - Ne-Yo - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Closer - Ne-Yo|"
+    },
+    {
+        "name": "Closer - The Chainsmokers ft. Halsey - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Closer - The Chainsmokers ft. Halsey|"
+    },
+    {
+        "name": "Closer - The Chainsmokers ft. Halsey - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Closer - The Chainsmokers ft. Halsey|"
+    },
+    {
+        "name": "Come & Go - Juice WRLD w/ Marshmello - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Come & Go - Juice WRLD w/ Marshmello|"
+    },
+    {
+        "name": "Come & Go - Juice WRLD w/ Marshmello - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Come & Go - Juice WRLD w/ Marshmello|"
+    },
+    {
+        "name": "Coral Chorus (Remix) - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "C",
+            "Epic Games"
+        ],
+        "requires": "|Coral Chorus (Remix) - Epic Games|"
+    },
+    {
+        "name": "Coral Chorus (Remix) - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "C",
+            "Epic Games"
+        ],
+        "requires": "|Coral Chorus (Remix) - Epic Games|"
+    },
+    {
+        "name": "Counting Stars - OneRepublic - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Counting Stars - OneRepublic|"
+    },
+    {
+        "name": "Counting Stars - OneRepublic - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Counting Stars - OneRepublic|"
+    },
+    {
+        "name": "Crank That (Soulja Boy) - Soulja Boy Tell 'Em - Song Clear",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Crank That (Soulja Boy) - Soulja Boy Tell 'Em|"
+    },
+    {
+        "name": "Crank That (Soulja Boy) - Soulja Boy Tell 'Em - Song Start",
+        "category": [
+            "(Song List)",
+            "C"
+        ],
+        "requires": "|Crank That (Soulja Boy) - Soulja Boy Tell 'Em|"
+    },
+    {
+        "name": "Crimson Barony - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "C",
+            "Epic Games"
+        ],
+        "requires": "|Crimson Barony - Epic Games|"
+    },
+    {
+        "name": "Crimson Barony - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "C",
+            "Epic Games"
+        ],
+        "requires": "|Crimson Barony - Epic Games|"
+    },
+    {
+        "name": "Daisy 2.0 - Ashnikko ft. Hatsune Miku - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Daisy 2.0 - Ashnikko ft. Hatsune Miku|"
+    },
+    {
+        "name": "Daisy 2.0 - Ashnikko ft. Hatsune Miku - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Daisy 2.0 - Ashnikko ft. Hatsune Miku|"
+    },
+    {
+        "name": "DAKITI - Bad Bunny and Jhayco - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|DAKITI - Bad Bunny and Jhayco|"
+    },
+    {
+        "name": "DAKITI - Bad Bunny and Jhayco - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|DAKITI - Bad Bunny and Jhayco|"
+    },
+    {
+        "name": "Dance Therapy - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "D",
+            "Epic Games"
+        ],
+        "requires": "|Dance Therapy - Epic Games|"
+    },
+    {
+        "name": "Dance Therapy - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "D",
+            "Epic Games"
+        ],
+        "requires": "|Dance Therapy - Epic Games|"
+    },
+    {
+        "name": "Dancing in the Flames - The Weeknd - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dancing in the Flames - The Weeknd|"
+    },
+    {
+        "name": "Dancing in the Flames - The Weeknd - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dancing in the Flames - The Weeknd|"
+    },
+    {
+        "name": "Dark Horse - Katy Perry ft. Juicy J - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dark Horse - Katy Perry ft. Juicy J|"
+    },
+    {
+        "name": "Dark Horse - Katy Perry ft. Juicy J - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dark Horse - Katy Perry ft. Juicy J|"
+    },
+    {
+        "name": "Dark Thoughts - Lil Tecca - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dark Thoughts - Lil Tecca|"
+    },
+    {
+        "name": "Dark Thoughts - Lil Tecca - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dark Thoughts - Lil Tecca|"
+    },
+    {
+        "name": "dashstar VIP - Knock2 - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|dashstar VIP - Knock2|"
+    },
+    {
+        "name": "dashstar VIP - Knock2 - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|dashstar VIP - Knock2|"
+    },
+    {
+        "name": "Dawn Of A New Age - Jay Anderson, Mikhail Galkin - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dawn Of A New Age - Jay Anderson, Mikhail Galkin|"
+    },
+    {
+        "name": "Dawn Of A New Age - Jay Anderson, Mikhail Galkin - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dawn Of A New Age - Jay Anderson, Mikhail Galkin|"
+    },
+    {
+        "name": "Day 'N' Nite - Kid Cudi - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Day 'N' Nite - Kid Cudi|"
+    },
+    {
+        "name": "Day 'N' Nite - Kid Cudi - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Day 'N' Nite - Kid Cudi|"
+    },
+    {
+        "name": "Dexting - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "D",
+            "Epic Games"
+        ],
+        "requires": "|Dexting - Epic Games|"
+    },
+    {
+        "name": "Dexting - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "D",
+            "Epic Games"
+        ],
+        "requires": "|Dexting - Epic Games|"
+    },
+    {
+        "name": "Dog Days Are Over - Florence + The Machine - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dog Days Are Over - Florence + The Machine|"
+    },
+    {
+        "name": "Dog Days Are Over - Florence + The Machine - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dog Days Are Over - Florence + The Machine|"
+    },
+    {
+        "name": "Don't Cross Me - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "D",
+            "Epic Games"
+        ],
+        "requires": "|Don't Cross Me - Epic Games|"
+    },
+    {
+        "name": "Don't Cross Me - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "D",
+            "Epic Games"
+        ],
+        "requires": "|Don't Cross Me - Epic Games|"
+    },
+    {
+        "name": "Doot Doot (67) - Skrilla - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Doot Doot (67) - Skrilla|"
+    },
+    {
+        "name": "Doot Doot (67) - Skrilla - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Doot Doot (67) - Skrilla|"
+    },
+    {
+        "name": "Dragula - Rob Zombie - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dragula - Rob Zombie|"
+    },
+    {
+        "name": "Dragula - Rob Zombie - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Dragula - Rob Zombie|"
+    },
+    {
+        "name": "Dreamer - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "D",
+            "Epic Games"
+        ],
+        "requires": "|Dreamer - Epic Games|"
+    },
+    {
+        "name": "Dreamer - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "D",
+            "Epic Games"
+        ],
+        "requires": "|Dreamer - Epic Games|"
+    },
+    {
+        "name": "Drill Dark - Alt-Life Music - Song Clear",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Drill Dark - Alt-Life Music|"
+    },
+    {
+        "name": "Drill Dark - Alt-Life Music - Song Start",
+        "category": [
+            "(Song List)",
+            "D"
+        ],
+        "requires": "|Drill Dark - Alt-Life Music|"
+    },
+    {
+        "name": "El Paletero - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "E",
+            "Epic Games"
+        ],
+        "requires": "|El Paletero - Epic Games|"
+    },
+    {
+        "name": "El Paletero - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "E",
+            "Epic Games"
+        ],
+        "requires": "|El Paletero - Epic Games|"
+    },
+    {
+        "name": "emo girl - mgk ft. WILLOW - Song Clear",
+        "category": [
+            "(Song List)",
+            "E"
+        ],
+        "requires": "|emo girl - mgk ft. WILLOW|"
+    },
+    {
+        "name": "emo girl - mgk ft. WILLOW - Song Start",
+        "category": [
+            "(Song List)",
+            "E"
+        ],
+        "requires": "|emo girl - mgk ft. WILLOW|"
+    },
+    {
+        "name": "Empty Out Your Pockets - Juice WRLD - Song Clear",
+        "category": [
+            "(Song List)",
+            "E"
+        ],
+        "requires": "|Empty Out Your Pockets - Juice WRLD|"
+    },
+    {
+        "name": "Empty Out Your Pockets - Juice WRLD - Song Start",
+        "category": [
+            "(Song List)",
+            "E"
+        ],
+        "requires": "|Empty Out Your Pockets - Juice WRLD|"
+    },
+    {
+        "name": "End of the Earth - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "E",
+            "Epic Games"
+        ],
+        "requires": "|End of the Earth - Epic Games|"
+    },
+    {
+        "name": "End of the Earth - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "E",
+            "Epic Games"
+        ],
+        "requires": "|End of the Earth - Epic Games|"
+    },
+    {
+        "name": "Espresso - Sabrina Carpenter - Song Clear",
+        "category": [
+            "(Song List)",
+            "E"
+        ],
+        "requires": "|Espresso - Sabrina Carpenter|"
+    },
+    {
+        "name": "Espresso - Sabrina Carpenter - Song Start",
+        "category": [
+            "(Song List)",
+            "E"
+        ],
+        "requires": "|Espresso - Sabrina Carpenter|"
+    },
+    {
+        "name": "Everlong - Foo Fighters - Song Clear",
+        "category": [
+            "(Song List)",
+            "E"
+        ],
+        "requires": "|Everlong - Foo Fighters|"
+    },
+    {
+        "name": "Everlong - Foo Fighters - Song Start",
+        "category": [
+            "(Song List)",
+            "E"
+        ],
+        "requires": "|Everlong - Foo Fighters|"
+    },
+    {
+        "name": "Everybody Falls (Chill Mix) - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "E",
+            "Epic Games"
+        ],
+        "requires": "|Everybody Falls (Chill Mix) - Epic Games|"
+    },
+    {
+        "name": "Everybody Falls (Chill Mix) - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "E",
+            "Epic Games"
+        ],
+        "requires": "|Everybody Falls (Chill Mix) - Epic Games|"
+    },
+    {
+        "name": "Eyes Closed - Imagine Dragons - Song Clear",
+        "category": [
+            "(Song List)",
+            "E"
+        ],
+        "requires": "|Eyes Closed - Imagine Dragons|"
+    },
+    {
+        "name": "Eyes Closed - Imagine Dragons - Song Start",
+        "category": [
+            "(Song List)",
+            "E"
+        ],
+        "requires": "|Eyes Closed - Imagine Dragons|"
+    },
+    {
+        "name": "Faint - Linkin Park - Song Clear",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Faint - Linkin Park|"
+    },
+    {
+        "name": "Faint - Linkin Park - Song Start",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Faint - Linkin Park|"
+    },
+    {
+        "name": "Fallen Stars - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Fallen Stars - Epic Games|"
+    },
+    {
+        "name": "Fallen Stars - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Fallen Stars - Epic Games|"
+    },
+    {
+        "name": "Fancy - Bigger Story Music - Song Clear",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Fancy - Bigger Story Music|"
+    },
+    {
+        "name": "Fancy - Bigger Story Music - Song Start",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Fancy - Bigger Story Music|"
+    },
+    {
+        "name": "Fancy Feet (Remix) - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Fancy Feet (Remix) - Epic Games|"
+    },
+    {
+        "name": "Fancy Feet (Remix) - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Fancy Feet (Remix) - Epic Games|"
+    },
+    {
+        "name": "Feather - Sabrina Carpenter - Song Clear",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Feather - Sabrina Carpenter|"
+    },
+    {
+        "name": "Feather - Sabrina Carpenter - Song Start",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Feather - Sabrina Carpenter|"
+    },
+    {
+        "name": "Feel Good Inc - Gorillaz - Song Clear",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Feel Good Inc - Gorillaz|"
+    },
+    {
+        "name": "Feel Good Inc - Gorillaz - Song Start",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Feel Good Inc - Gorillaz|"
+    },
+    {
+        "name": "Find the Fury - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Find the Fury - Epic Games|"
+    },
+    {
+        "name": "Find the Fury - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Find the Fury - Epic Games|"
+    },
+    {
+        "name": "Fire and Steel - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Fire and Steel - Epic Games|"
+    },
+    {
+        "name": "Fire and Steel - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Fire and Steel - Epic Games|"
+    },
+    {
+        "name": "Fireball - Pitbull ft. John Ryan - Song Clear",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Fireball - Pitbull ft. John Ryan|"
+    },
+    {
+        "name": "Fireball - Pitbull ft. John Ryan - Song Start",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Fireball - Pitbull ft. John Ryan|"
+    },
+    {
+        "name": "Firework - Katy Perry - Song Clear",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Firework - Katy Perry|"
+    },
+    {
+        "name": "Firework - Katy Perry - Song Start",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Firework - Katy Perry|"
+    },
+    {
+        "name": "First Person - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|First Person - Epic Games|"
+    },
+    {
+        "name": "First Person - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|First Person - Epic Games|"
+    },
+    {
+        "name": "Flickering Flame - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Flickering Flame - Epic Games|"
+    },
+    {
+        "name": "Flickering Flame - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Flickering Flame - Epic Games|"
+    },
+    {
+        "name": "For O.X.R.! - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|For O.X.R.! - Epic Games|"
+    },
+    {
+        "name": "For O.X.R.! - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|For O.X.R.! - Epic Games|"
+    },
+    {
+        "name": "Fortunes End - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Fortunes End - Epic Games|"
+    },
+    {
+        "name": "Fortunes End - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Fortunes End - Epic Games|"
+    },
+    {
+        "name": "Friday I'm In Love - The Cure - Song Clear",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Friday I'm In Love - The Cure|"
+    },
+    {
+        "name": "Friday I'm In Love - The Cure - Song Start",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Friday I'm In Love - The Cure|"
+    },
+    {
+        "name": "Friendly Fire - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Friendly Fire - Epic Games|"
+    },
+    {
+        "name": "Friendly Fire - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "F",
+            "Epic Games"
+        ],
+        "requires": "|Friendly Fire - Epic Games|"
+    },
+    {
+        "name": "Fuel - Metallica - Song Clear",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Fuel - Metallica|"
+    },
+    {
+        "name": "Fuel - Metallica - Song Start",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|Fuel - Metallica|"
+    },
+    {
+        "name": "FUTW (Vixi Solo Version) - LISA - Song Clear",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|FUTW (Vixi Solo Version) - LISA|"
+    },
+    {
+        "name": "FUTW (Vixi Solo Version) - LISA - Song Start",
+        "category": [
+            "(Song List)",
+            "F"
+        ],
+        "requires": "|FUTW (Vixi Solo Version) - LISA|"
+    },
+    {
+        "name": "Gangnam Style - PSY - Song Clear",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Gangnam Style - PSY|"
+    },
+    {
+        "name": "Gangnam Style - PSY - Song Start",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Gangnam Style - PSY|"
+    },
+    {
+        "name": "Gasolina - Daddy Yankee - Song Clear",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Gasolina - Daddy Yankee|"
+    },
+    {
+        "name": "Gasolina - Daddy Yankee - Song Start",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Gasolina - Daddy Yankee|"
+    },
+    {
+        "name": "get him back! - Olivia Rodrigo - Song Clear",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|get him back! - Olivia Rodrigo|"
+    },
+    {
+        "name": "get him back! - Olivia Rodrigo - Song Start",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|get him back! - Olivia Rodrigo|"
+    },
+    {
+        "name": "Get Jiggy - B Jack$, ZEDDY WILL - Song Clear",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Get Jiggy - B Jack$, ZEDDY WILL|"
+    },
+    {
+        "name": "Get Jiggy - B Jack$, ZEDDY WILL - Song Start",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Get Jiggy - B Jack$, ZEDDY WILL|"
+    },
+    {
+        "name": "Get Low - Lil Jon & The East Side Boyz ft. Ying Yang Twins - Song Clear",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Get Low - Lil Jon & The East Side Boyz ft. Ying Yang Twins|"
+    },
+    {
+        "name": "Get Low - Lil Jon & The East Side Boyz ft. Ying Yang Twins - Song Start",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Get Low - Lil Jon & The East Side Boyz ft. Ying Yang Twins|"
+    },
+    {
+        "name": "Ghosts 'n' Stuff - deadmau5, Rob Swire - Song Clear",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Ghosts 'n' Stuff - deadmau5, Rob Swire|"
+    },
+    {
+        "name": "Ghosts 'n' Stuff - deadmau5, Rob Swire - Song Start",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Ghosts 'n' Stuff - deadmau5, Rob Swire|"
+    },
+    {
+        "name": "Give It Away - Red Hot Chili Peppers - Song Clear",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Give It Away - Red Hot Chili Peppers|"
+    },
+    {
+        "name": "Give It Away - Red Hot Chili Peppers - Song Start",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Give It Away - Red Hot Chili Peppers|"
+    },
+    {
+        "name": "Give Me Everything - Pitbull ft. Ne-Yo, Afrojack & Nayer - Song Clear",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Give Me Everything - Pitbull ft. Ne-Yo, Afrojack & Nayer|"
+    },
+    {
+        "name": "Give Me Everything - Pitbull ft. Ne-Yo, Afrojack & Nayer - Song Start",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Give Me Everything - Pitbull ft. Ne-Yo, Afrojack & Nayer|"
+    },
+    {
+        "name": "Go With The Flow - Queens of the Stone Age - Song Clear",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Go With The Flow - Queens of the Stone Age|"
+    },
+    {
+        "name": "Go With The Flow - Queens of the Stone Age - Song Start",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Go With The Flow - Queens of the Stone Age|"
+    },
+    {
+        "name": "good 4 u - Olivia Rodrigo - Song Clear",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|good 4 u - Olivia Rodrigo|"
+    },
+    {
+        "name": "good 4 u - Olivia Rodrigo - Song Start",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|good 4 u - Olivia Rodrigo|"
+    },
+    {
+        "name": "Gorgeous - Doja Cat - Song Clear",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Gorgeous - Doja Cat|"
+    },
+    {
+        "name": "Gorgeous - Doja Cat - Song Start",
+        "category": [
+            "(Song List)",
+            "G"
+        ],
+        "requires": "|Gorgeous - Doja Cat|"
+    },
+    {
+        "name": "Gwenpool's Multiverse - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "G",
+            "Epic Games"
+        ],
+        "requires": "|Gwenpool's Multiverse - Epic Games|"
+    },
+    {
+        "name": "Gwenpool's Multiverse - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "G",
+            "Epic Games"
+        ],
+        "requires": "|Gwenpool's Multiverse - Epic Games|"
+    },
+    {
+        "name": "Heat Waves - Glass Animals - Song Clear",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Heat Waves - Glass Animals|"
+    },
+    {
+        "name": "Heat Waves - Glass Animals - Song Start",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Heat Waves - Glass Animals|"
+    },
+    {
+        "name": "Hey Brother - Avicii - Song Clear",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Hey Brother - Avicii|"
+    },
+    {
+        "name": "Hey Brother - Avicii - Song Start",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Hey Brother - Avicii|"
+    },
+    {
+        "name": "Hey Ya! - Outkast - Song Clear",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Hey Ya! - Outkast|"
+    },
+    {
+        "name": "Hey Ya! - Outkast - Song Start",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Hey Ya! - Outkast|"
+    },
+    {
+        "name": "Highway Tune - Greta Van Fleet - Song Clear",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Highway Tune - Greta Van Fleet|"
+    },
+    {
+        "name": "Highway Tune - Greta Van Fleet - Song Start",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Highway Tune - Greta Van Fleet|"
+    },
+    {
+        "name": "Hold Me Closer - Elton John & Britney Spears - Song Clear",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Hold Me Closer - Elton John & Britney Spears|"
+    },
+    {
+        "name": "Hold Me Closer - Elton John & Britney Spears - Song Start",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Hold Me Closer - Elton John & Britney Spears|"
+    },
+    {
+        "name": "Holiday - Green Day - Song Clear",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Holiday - Green Day|"
+    },
+    {
+        "name": "Holiday - Green Day - Song Start",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Holiday - Green Day|"
+    },
+    {
+        "name": "HUMBLE. - Kendrick Lamar - Song Clear",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|HUMBLE. - Kendrick Lamar|"
+    },
+    {
+        "name": "HUMBLE. - Kendrick Lamar - Song Start",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|HUMBLE. - Kendrick Lamar|"
+    },
+    {
+        "name": "Hysteria - Muse - Song Clear",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Hysteria - Muse|"
+    },
+    {
+        "name": "Hysteria - Muse - Song Start",
+        "category": [
+            "(Song List)",
+            "H"
+        ],
+        "requires": "|Hysteria - Muse|"
+    },
+    {
+        "name": "i - Kendrick Lamar - Song Clear",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|i - Kendrick Lamar|"
+    },
+    {
+        "name": "i - Kendrick Lamar - Song Start",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|i - Kendrick Lamar|"
+    },
+    {
+        "name": "I Follow Rivers (The Magician Remix) - Lykke Li, The Magician - Song Clear",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|I Follow Rivers (The Magician Remix) - Lykke Li, The Magician|"
+    },
+    {
+        "name": "I Follow Rivers (The Magician Remix) - Lykke Li, The Magician - Song Start",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|I Follow Rivers (The Magician Remix) - Lykke Li, The Magician|"
+    },
+    {
+        "name": "I Love Rock & Roll - Joan Jett & The Blackhearts - Song Clear",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|I Love Rock & Roll - Joan Jett & The Blackhearts|"
+    },
+    {
+        "name": "I Love Rock & Roll - Joan Jett & The Blackhearts - Song Start",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|I Love Rock & Roll - Joan Jett & The Blackhearts|"
+    },
+    {
+        "name": "I Think I'm OKAY - mgk, YUNGBLUD & Travis Barker - Song Clear",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|I Think I'm OKAY - mgk, YUNGBLUD & Travis Barker|"
+    },
+    {
+        "name": "I Think I'm OKAY - mgk, YUNGBLUD & Travis Barker - Song Start",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|I Think I'm OKAY - mgk, YUNGBLUD & Travis Barker|"
+    },
+    {
+        "name": "i walk this earth all by myself - EKKSTACY - Song Clear",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|i walk this earth all by myself - EKKSTACY|"
+    },
+    {
+        "name": "i walk this earth all by myself - EKKSTACY - Song Start",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|i walk this earth all by myself - EKKSTACY|"
+    },
+    {
+        "name": "I'm a Winner - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "I",
+            "Epic Games"
+        ],
+        "requires": "|I'm a Winner - Epic Games|"
+    },
+    {
+        "name": "I'm a Winner - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "I",
+            "Epic Games"
+        ],
+        "requires": "|I'm a Winner - Epic Games|"
+    },
+    {
+        "name": "I'm the Visual - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "I",
+            "Epic Games"
+        ],
+        "requires": "|I'm the Visual - Epic Games|"
+    },
+    {
+        "name": "I'm the Visual - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "I",
+            "Epic Games"
+        ],
+        "requires": "|I'm the Visual - Epic Games|"
+    },
+    {
+        "name": "In My Room - Julia Wolf - Song Clear",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|In My Room - Julia Wolf|"
+    },
+    {
+        "name": "In My Room - Julia Wolf - Song Start",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|In My Room - Julia Wolf|"
+    },
+    {
+        "name": "In The End - Linkin Park - Song Clear",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|In The End - Linkin Park|"
+    },
+    {
+        "name": "In The End - Linkin Park - Song Start",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|In The End - Linkin Park|"
+    },
+    {
+        "name": "Insane in the Brain - Cypress Hill - Song Clear",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|Insane in the Brain - Cypress Hill|"
+    },
+    {
+        "name": "Insane in the Brain - Cypress Hill - Song Start",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|Insane in the Brain - Cypress Hill|"
+    },
+    {
+        "name": "Instant Crush - Daft Punk ft. Julian Casablancas - Song Clear",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|Instant Crush - Daft Punk ft. Julian Casablancas|"
+    },
+    {
+        "name": "Instant Crush - Daft Punk ft. Julian Casablancas - Song Start",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|Instant Crush - Daft Punk ft. Julian Casablancas|"
+    },
+    {
+        "name": "Into the Underworld - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "I",
+            "Epic Games"
+        ],
+        "requires": "|Into the Underworld - Epic Games|"
+    },
+    {
+        "name": "Into the Underworld - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "I",
+            "Epic Games"
+        ],
+        "requires": "|Into the Underworld - Epic Games|"
+    },
+    {
+        "name": "It Takes Two - Rob Base & DJ EZ ROCK - Song Clear",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|It Takes Two - Rob Base & DJ EZ ROCK|"
+    },
+    {
+        "name": "It Takes Two - Rob Base & DJ EZ ROCK - Song Start",
+        "category": [
+            "(Song List)",
+            "I"
+        ],
+        "requires": "|It Takes Two - Rob Base & DJ EZ ROCK|"
+    },
+    {
+        "name": "Juicy - The Notorious B.I.G. - Song Clear",
+        "category": [
+            "(Song List)",
+            "J"
+        ],
+        "requires": "|Juicy - The Notorious B.I.G.|"
+    },
+    {
+        "name": "Juicy - The Notorious B.I.G. - Song Start",
+        "category": [
+            "(Song List)",
+            "J"
+        ],
+        "requires": "|Juicy - The Notorious B.I.G.|"
+    },
+    {
+        "name": "Juno - Sabrina Carpenter - Song Clear",
+        "category": [
+            "(Song List)",
+            "J"
+        ],
+        "requires": "|Juno - Sabrina Carpenter|"
+    },
+    {
+        "name": "Juno - Sabrina Carpenter - Song Start",
+        "category": [
+            "(Song List)",
+            "J"
+        ],
+        "requires": "|Juno - Sabrina Carpenter|"
+    },
+    {
+        "name": "Just A Holiday in Battlewood - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "J",
+            "Epic Games"
+        ],
+        "requires": "|Just A Holiday in Battlewood - Epic Games|"
+    },
+    {
+        "name": "Just A Holiday in Battlewood - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "J",
+            "Epic Games"
+        ],
+        "requires": "|Just A Holiday in Battlewood - Epic Games|"
+    },
+    {
+        "name": "Keep Poppin - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "K",
+            "Epic Games"
+        ],
+        "requires": "|Keep Poppin - Epic Games|"
+    },
+    {
+        "name": "Keep Poppin - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "K",
+            "Epic Games"
+        ],
+        "requires": "|Keep Poppin - Epic Games|"
+    },
+    {
+        "name": "Kids - MGMT - Song Clear",
+        "category": [
+            "(Song List)",
+            "K"
+        ],
+        "requires": "|Kids - MGMT|"
+    },
+    {
+        "name": "Kids - MGMT - Song Start",
+        "category": [
+            "(Song List)",
+            "K"
+        ],
+        "requires": "|Kids - MGMT|"
+    },
+    {
+        "name": "Killing In The Name - Rage Against The Machine - Song Clear",
+        "category": [
+            "(Song List)",
+            "K"
+        ],
+        "requires": "|Killing In The Name - Rage Against The Machine|"
+    },
+    {
+        "name": "Killing In The Name - Rage Against The Machine - Song Start",
+        "category": [
+            "(Song List)",
+            "K"
+        ],
+        "requires": "|Killing In The Name - Rage Against The Machine|"
+    },
+    {
+        "name": "Kiss Me More - Doja Cat ft. SZA - Song Clear",
+        "category": [
+            "(Song List)",
+            "K"
+        ],
+        "requires": "|Kiss Me More - Doja Cat ft. SZA|"
+    },
+    {
+        "name": "Kiss Me More - Doja Cat ft. SZA - Song Start",
+        "category": [
+            "(Song List)",
+            "K"
+        ],
+        "requires": "|Kiss Me More - Doja Cat ft. SZA|"
+    },
+    {
+        "name": "Kryptonite - 3 Doors Down - Song Clear",
+        "category": [
+            "(Song List)",
+            "K"
+        ],
+        "requires": "|Kryptonite - 3 Doors Down|"
+    },
+    {
+        "name": "Kryptonite - 3 Doors Down - Song Start",
+        "category": [
+            "(Song List)",
+            "K"
+        ],
+        "requires": "|Kryptonite - 3 Doors Down|"
+    },
+    {
+        "name": "L'amour Cache - Gijs Knol - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|L'amour Cache - Gijs Knol|"
+    },
+    {
+        "name": "L'amour Cache - Gijs Knol - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|L'amour Cache - Gijs Knol|"
+    },
+    {
+        "name": "LA CHONA - LOS TUCANES DE TIJUANA - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|LA CHONA - LOS TUCANES DE TIJUANA|"
+    },
+    {
+        "name": "LA CHONA - LOS TUCANES DE TIJUANA - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|LA CHONA - LOS TUCANES DE TIJUANA|"
+    },
+    {
+        "name": "Larry's Place - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Larry's Place - Epic Games|"
+    },
+    {
+        "name": "Larry's Place - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Larry's Place - Epic Games|"
+    },
+    {
+        "name": "Last Resort (2020) - Papa Roach - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Last Resort (2020) - Papa Roach|"
+    },
+    {
+        "name": "Last Resort (2020) - Papa Roach - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Last Resort (2020) - Papa Roach|"
+    },
+    {
+        "name": "Lean Back - Terror Squad ft. Remy & Fat Joe - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Lean Back - Terror Squad ft. Remy & Fat Joe|"
+    },
+    {
+        "name": "Lean Back - Terror Squad ft. Remy & Fat Joe - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Lean Back - Terror Squad ft. Remy & Fat Joe|"
+    },
+    {
+        "name": "Lean Wit Me - Juice WRLD - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Lean Wit Me - Juice WRLD|"
+    },
+    {
+        "name": "Lean Wit Me - Juice WRLD - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Lean Wit Me - Juice WRLD|"
+    },
+    {
+        "name": "Leave The Door Open - Silk Sonic - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Leave The Door Open - Silk Sonic|"
+    },
+    {
+        "name": "Leave The Door Open - Silk Sonic - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Leave The Door Open - Silk Sonic|"
+    },
+    {
+        "name": "Less Than - Nine Inch Nails - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Less Than - Nine Inch Nails|"
+    },
+    {
+        "name": "Less Than - Nine Inch Nails - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Less Than - Nine Inch Nails|"
+    },
+    {
+        "name": "Let It Burn - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Let It Burn - Epic Games|"
+    },
+    {
+        "name": "Let It Burn - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Let It Burn - Epic Games|"
+    },
+    {
+        "name": "Let You Down - NF - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Let You Down - NF|"
+    },
+    {
+        "name": "Let You Down - NF - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Let You Down - NF|"
+    },
+    {
+        "name": "Lights, Camera, Action - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Lights, Camera, Action - Epic Games|"
+    },
+    {
+        "name": "Lights, Camera, Action - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Lights, Camera, Action - Epic Games|"
+    },
+    {
+        "name": "Like A G6 - Far East Movement ft. The Cataracs & Dev - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Like A G6 - Far East Movement ft. The Cataracs & Dev|"
+    },
+    {
+        "name": "Like A G6 - Far East Movement ft. The Cataracs & Dev - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Like A G6 - Far East Movement ft. The Cataracs & Dev|"
+    },
+    {
+        "name": "Limitless (Murda Beatz Remix) - Epic Games ft. Murda Beatz - Song Clear",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Limitless (Murda Beatz Remix) - Epic Games ft. Murda Beatz|"
+    },
+    {
+        "name": "Limitless (Murda Beatz Remix) - Epic Games ft. Murda Beatz - Song Start",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Limitless (Murda Beatz Remix) - Epic Games ft. Murda Beatz|"
+    },
+    {
+        "name": "London - Lil Uzi Vert - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|London - Lil Uzi Vert|"
+    },
+    {
+        "name": "London - Lil Uzi Vert - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|London - Lil Uzi Vert|"
+    },
+    {
+        "name": "lonely - speaker knockerz - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|lonely - speaker knockerz|"
+    },
+    {
+        "name": "lonely - speaker knockerz - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|lonely - speaker knockerz|"
+    },
+    {
+        "name": "Lord of the Wasteland - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Lord of the Wasteland - Epic Games|"
+    },
+    {
+        "name": "Lord of the Wasteland - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Lord of the Wasteland - Epic Games|"
+    },
+    {
+        "name": "Love Don't Cost A Thing - Jennifer Lopez - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Love Don't Cost A Thing - Jennifer Lopez|"
+    },
+    {
+        "name": "Love Don't Cost A Thing - Jennifer Lopez - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Love Don't Cost A Thing - Jennifer Lopez|"
+    },
+    {
+        "name": "Love Me - Lil Tecca - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Love Me - Lil Tecca|"
+    },
+    {
+        "name": "Love Me - Lil Tecca - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Love Me - Lil Tecca|"
+    },
+    {
+        "name": "Loves Like a Lady - Anthony Harrison - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Loves Like a Lady - Anthony Harrison|"
+    },
+    {
+        "name": "Loves Like a Lady - Anthony Harrison - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Loves Like a Lady - Anthony Harrison|"
+    },
+    {
+        "name": "Lucid Dreams - Juice WRLD - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Lucid Dreams - Juice WRLD|"
+    },
+    {
+        "name": "Lucid Dreams - Juice WRLD - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|Lucid Dreams - Juice WRLD|"
+    },
+    {
+        "name": "Lucky Duck - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Lucky Duck - Epic Games|"
+    },
+    {
+        "name": "Lucky Duck - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "L",
+            "Epic Games"
+        ],
+        "requires": "|Lucky Duck - Epic Games|"
+    },
+    {
+        "name": "LUNCH - Billie Eilish - Song Clear",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|LUNCH - Billie Eilish|"
+    },
+    {
+        "name": "LUNCH - Billie Eilish - Song Start",
+        "category": [
+            "(Song List)",
+            "L"
+        ],
+        "requires": "|LUNCH - Billie Eilish|"
+    },
+    {
+        "name": "Magenta Ride - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Magenta Ride - Epic Games|"
+    },
+    {
+        "name": "Magenta Ride - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Magenta Ride - Epic Games|"
+    },
+    {
+        "name": "MAGICAL CURE! LOVE SHOT! - SAWTOWNE ft. Hatsune Miku - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|MAGICAL CURE! LOVE SHOT! - SAWTOWNE ft. Hatsune Miku|"
+    },
+    {
+        "name": "MAGICAL CURE! LOVE SHOT! - SAWTOWNE ft. Hatsune Miku - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|MAGICAL CURE! LOVE SHOT! - SAWTOWNE ft. Hatsune Miku|"
+    },
+    {
+        "name": "Make It Known - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Make It Known - Epic Games|"
+    },
+    {
+        "name": "Make It Known - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Make It Known - Epic Games|"
+    },
+    {
+        "name": "Make the Crowd Roar - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Make the Crowd Roar - Epic Games|"
+    },
+    {
+        "name": "Make the Crowd Roar - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Make the Crowd Roar - Epic Games|"
+    },
+    {
+        "name": "Maps - Maroon 5 - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Maps - Maroon 5|"
+    },
+    {
+        "name": "Maps - Maroon 5 - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Maps - Maroon 5|"
+    },
+    {
+        "name": "March Of The Pigs - Nine Inch Nails - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|March Of The Pigs - Nine Inch Nails|"
+    },
+    {
+        "name": "March Of The Pigs - Nine Inch Nails - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|March Of The Pigs - Nine Inch Nails|"
+    },
+    {
+        "name": "Master of Puppets - Metallica - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Master of Puppets - Metallica|"
+    },
+    {
+        "name": "Master of Puppets - Metallica - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Master of Puppets - Metallica|"
+    },
+    {
+        "name": "Meet Me in the Middle - L1 - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Meet Me in the Middle - L1|"
+    },
+    {
+        "name": "Meet Me in the Middle - L1 - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Meet Me in the Middle - L1|"
+    },
+    {
+        "name": "Memories - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Memories - Epic Games|"
+    },
+    {
+        "name": "Memories - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Memories - Epic Games|"
+    },
+    {
+        "name": "Misery Business - Paramore - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Misery Business - Paramore|"
+    },
+    {
+        "name": "Misery Business - Paramore - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Misery Business - Paramore|"
+    },
+    {
+        "name": "Mister Papi - Bigger Story Music - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Mister Papi - Bigger Story Music|"
+    },
+    {
+        "name": "Mister Papi - Bigger Story Music - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Mister Papi - Bigger Story Music|"
+    },
+    {
+        "name": "Mona Lisa - Mic Drop - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Mona Lisa - Mic Drop|"
+    },
+    {
+        "name": "Mona Lisa - Mic Drop - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Mona Lisa - Mic Drop|"
+    },
+    {
+        "name": "Mood - 24kGoldn ft. iann dior - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Mood - 24kGoldn ft. iann dior|"
+    },
+    {
+        "name": "Mood - 24kGoldn ft. iann dior - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Mood - 24kGoldn ft. iann dior|"
+    },
+    {
+        "name": "Move - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Move - Epic Games|"
+    },
+    {
+        "name": "Move - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Move - Epic Games|"
+    },
+    {
+        "name": "Move Like the Mist - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Move Like the Mist - Epic Games|"
+    },
+    {
+        "name": "Move Like the Mist - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "M",
+            "Epic Games"
+        ],
+        "requires": "|Move Like the Mist - Epic Games|"
+    },
+    {
+        "name": "Mr. Brightside - The Killers - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Mr. Brightside - The Killers|"
+    },
+    {
+        "name": "Mr. Brightside - The Killers - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Mr. Brightside - The Killers|"
+    },
+    {
+        "name": "Mun Ra - Sabotage & Insituto - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Mun Ra - Sabotage & Insituto|"
+    },
+    {
+        "name": "Mun Ra - Sabotage & Insituto - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|Mun Ra - Sabotage & Insituto|"
+    },
+    {
+        "name": "my ex's best friend - mgk & blackbear - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|my ex's best friend - mgk & blackbear|"
+    },
+    {
+        "name": "my ex's best friend - mgk & blackbear - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|my ex's best friend - mgk & blackbear|"
+    },
+    {
+        "name": "My Songs Know What You Did In The Dark (Light Em Up) - Fall Out Boy - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|My Songs Know What You Did In The Dark (Light Em Up) - Fall Out Boy|"
+    },
+    {
+        "name": "My Songs Know What You Did In The Dark (Light Em Up) - Fall Out Boy - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|My Songs Know What You Did In The Dark (Light Em Up) - Fall Out Boy|"
+    },
+    {
+        "name": "My Sound - Almost Tomorrow - Song Clear",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|My Sound - Almost Tomorrow|"
+    },
+    {
+        "name": "My Sound - Almost Tomorrow - Song Start",
+        "category": [
+            "(Song List)",
+            "M"
+        ],
+        "requires": "|My Sound - Almost Tomorrow|"
+    },
+    {
+        "name": "Never Back Down - NickEh30 - Song Clear",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Never Back Down - NickEh30|"
+    },
+    {
+        "name": "Never Back Down - NickEh30 - Song Start",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Never Back Down - NickEh30|"
+    },
+    {
+        "name": "Next Semester - Twenty One Pilots - Song Clear",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Next Semester - Twenty One Pilots|"
+    },
+    {
+        "name": "Next Semester - Twenty One Pilots - Song Start",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Next Semester - Twenty One Pilots|"
+    },
+    {
+        "name": "Night Roses Song - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "N",
+            "Epic Games"
+        ],
+        "requires": "|Night Roses Song - Epic Games|"
+    },
+    {
+        "name": "Night Roses Song - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "N",
+            "Epic Games"
+        ],
+        "requires": "|Night Roses Song - Epic Games|"
+    },
+    {
+        "name": "Nightmare - Avenged Sevenfold - Song Clear",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Nightmare - Avenged Sevenfold|"
+    },
+    {
+        "name": "Nightmare - Avenged Sevenfold - Song Start",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Nightmare - Avenged Sevenfold|"
+    },
+    {
+        "name": "Nightmares Choice - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "N",
+            "Epic Games"
+        ],
+        "requires": "|Nightmares Choice - Epic Games|"
+    },
+    {
+        "name": "Nightmares Choice - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "N",
+            "Epic Games"
+        ],
+        "requires": "|Nightmares Choice - Epic Games|"
+    },
+    {
+        "name": "NO TRESPASSING - A$AP Rocky - Song Clear",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|NO TRESPASSING - A$AP Rocky|"
+    },
+    {
+        "name": "NO TRESPASSING - A$AP Rocky - Song Start",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|NO TRESPASSING - A$AP Rocky|"
+    },
+    {
+        "name": "Nonsense - Sabrina Carpenter - Song Clear",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Nonsense - Sabrina Carpenter|"
+    },
+    {
+        "name": "Nonsense - Sabrina Carpenter - Song Start",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Nonsense - Sabrina Carpenter|"
+    },
+    {
+        "name": "Not Without a Fight - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "N",
+            "Epic Games"
+        ],
+        "requires": "|Not Without a Fight - Epic Games|"
+    },
+    {
+        "name": "Not Without a Fight - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "N",
+            "Epic Games"
+        ],
+        "requires": "|Not Without a Fight - Epic Games|"
+    },
+    {
+        "name": "Nothing's Alright - WitchGang - Song Clear",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Nothing's Alright - WitchGang|"
+    },
+    {
+        "name": "Nothing's Alright - WitchGang - Song Start",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Nothing's Alright - WitchGang|"
+    },
+    {
+        "name": "Notorious Thugs - The Notorious B.I.G. - Song Clear",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Notorious Thugs - The Notorious B.I.G.|"
+    },
+    {
+        "name": "Notorious Thugs - The Notorious B.I.G. - Song Start",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Notorious Thugs - The Notorious B.I.G.|"
+    },
+    {
+        "name": "Numb - Linkin Park - Song Clear",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Numb - Linkin Park|"
+    },
+    {
+        "name": "Numb - Linkin Park - Song Start",
+        "category": [
+            "(Song List)",
+            "N"
+        ],
+        "requires": "|Numb - Linkin Park|"
+    },
+    {
+        "name": "OG (Future Remix) - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "O",
+            "Epic Games"
+        ],
+        "requires": "|OG (Future Remix) - Epic Games|"
+    },
+    {
+        "name": "OG (Future Remix) - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "O",
+            "Epic Games"
+        ],
+        "requires": "|OG (Future Remix) - Epic Games|"
+    },
+    {
+        "name": "On and On (Remix) - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "O",
+            "Epic Games"
+        ],
+        "requires": "|On and On (Remix) - Epic Games|"
+    },
+    {
+        "name": "On and On (Remix) - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "O",
+            "Epic Games"
+        ],
+        "requires": "|On and On (Remix) - Epic Games|"
+    },
+    {
+        "name": "One - Metallica - Song Clear",
+        "category": [
+            "(Song List)",
+            "O"
+        ],
+        "requires": "|One - Metallica|"
+    },
+    {
+        "name": "One - Metallica - Song Start",
+        "category": [
+            "(Song List)",
+            "O"
+        ],
+        "requires": "|One - Metallica|"
+    },
+    {
+        "name": "Orbital Overload - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "O",
+            "Epic Games"
+        ],
+        "requires": "|Orbital Overload - Epic Games|"
+    },
+    {
+        "name": "Orbital Overload - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "O",
+            "Epic Games"
+        ],
+        "requires": "|Orbital Overload - Epic Games|"
+    },
+    {
+        "name": "Oxytocin - Billie Eilish - Song Clear",
+        "category": [
+            "(Song List)",
+            "O"
+        ],
+        "requires": "|Oxytocin - Billie Eilish|"
+    },
+    {
+        "name": "Oxytocin - Billie Eilish - Song Start",
+        "category": [
+            "(Song List)",
+            "O"
+        ],
+        "requires": "|Oxytocin - Billie Eilish|"
+    },
+    {
+        "name": "Paradise City - Guns N' Roses - Song Clear",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Paradise City - Guns N' Roses|"
+    },
+    {
+        "name": "Paradise City - Guns N' Roses - Song Start",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Paradise City - Guns N' Roses|"
+    },
+    {
+        "name": "parents - YUNGBLUD - Song Clear",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|parents - YUNGBLUD|"
+    },
+    {
+        "name": "parents - YUNGBLUD - Song Start",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|parents - YUNGBLUD|"
+    },
+    {
+        "name": "Party Like A Rock Star - Shop Boyz - Song Clear",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Party Like A Rock Star - Shop Boyz|"
+    },
+    {
+        "name": "Party Like A Rock Star - Shop Boyz - Song Start",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Party Like A Rock Star - Shop Boyz|"
+    },
+    {
+        "name": "Pea Like Me - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "P",
+            "Epic Games"
+        ],
+        "requires": "|Pea Like Me - Epic Games|"
+    },
+    {
+        "name": "Pea Like Me - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "P",
+            "Epic Games"
+        ],
+        "requires": "|Pea Like Me - Epic Games|"
+    },
+    {
+        "name": "Pick It Up (Remix) - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "P",
+            "Epic Games"
+        ],
+        "requires": "|Pick It Up (Remix) - Epic Games|"
+    },
+    {
+        "name": "Pick It Up (Remix) - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "P",
+            "Epic Games"
+        ],
+        "requires": "|Pick It Up (Remix) - Epic Games|"
+    },
+    {
+        "name": "Pink Pony Club - Chappell Roan - Song Clear",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Pink Pony Club - Chappell Roan|"
+    },
+    {
+        "name": "Pink Pony Club - Chappell Roan - Song Start",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Pink Pony Club - Chappell Roan|"
+    },
+    {
+        "name": "Poison - Bell Biv DeVoe - Song Clear",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Poison - Bell Biv DeVoe|"
+    },
+    {
+        "name": "Poison - Bell Biv DeVoe - Song Start",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Poison - Bell Biv DeVoe|"
+    },
+    {
+        "name": "Poker Face - Lady Gaga - Song Clear",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Poker Face - Lady Gaga|"
+    },
+    {
+        "name": "Poker Face - Lady Gaga - Song Start",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Poker Face - Lady Gaga|"
+    },
+    {
+        "name": "Pompeii - Bastille - Song Clear",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Pompeii - Bastille|"
+    },
+    {
+        "name": "Pompeii - Bastille - Song Start",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Pompeii - Bastille|"
+    },
+    {
+        "name": "positions - Ariana Grande - Song Clear",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|positions - Ariana Grande|"
+    },
+    {
+        "name": "positions - Ariana Grande - Song Start",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|positions - Ariana Grande|"
+    },
+    {
+        "name": "PPPP - TAK ft. Hatsune Miku and Kasane Teto - Song Clear",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|PPPP - TAK ft. Hatsune Miku and Kasane Teto|"
+    },
+    {
+        "name": "PPPP - TAK ft. Hatsune Miku and Kasane Teto - Song Start",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|PPPP - TAK ft. Hatsune Miku and Kasane Teto|"
+    },
+    {
+        "name": "Pumped Up Kicks - Foster The People - Song Clear",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Pumped Up Kicks - Foster The People|"
+    },
+    {
+        "name": "Pumped Up Kicks - Foster The People - Song Start",
+        "category": [
+            "(Song List)",
+            "P"
+        ],
+        "requires": "|Pumped Up Kicks - Foster The People|"
+    },
+    {
+        "name": "Rain On Me - Lady Gaga & Ariana Grande - Song Clear",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Rain On Me - Lady Gaga & Ariana Grande|"
+    },
+    {
+        "name": "Rain On Me - Lady Gaga & Ariana Grande - Song Start",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Rain On Me - Lady Gaga & Ariana Grande|"
+    },
+    {
+        "name": "Ready For It - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "R",
+            "Epic Games"
+        ],
+        "requires": "|Ready For It - Epic Games|"
+    },
+    {
+        "name": "Ready For It - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "R",
+            "Epic Games"
+        ],
+        "requires": "|Ready For It - Epic Games|"
+    },
+    {
+        "name": "Regulate - Warren G ft. Nate Dogg - Song Clear",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Regulate - Warren G ft. Nate Dogg|"
+    },
+    {
+        "name": "Regulate - Warren G ft. Nate Dogg - Song Start",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Regulate - Warren G ft. Nate Dogg|"
+    },
+    {
+        "name": "Repeated Story - Hits Over Time - Song Clear",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Repeated Story - Hits Over Time|"
+    },
+    {
+        "name": "Repeated Story - Hits Over Time - Song Start",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Repeated Story - Hits Over Time|"
+    },
+    {
+        "name": "Return of the Tiger - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "R",
+            "Epic Games"
+        ],
+        "requires": "|Return of the Tiger - Epic Games|"
+    },
+    {
+        "name": "Return of the Tiger - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "R",
+            "Epic Games"
+        ],
+        "requires": "|Return of the Tiger - Epic Games|"
+    },
+    {
+        "name": "Ride - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "R",
+            "Epic Games"
+        ],
+        "requires": "|Ride - Epic Games|"
+    },
+    {
+        "name": "Ride - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "R",
+            "Epic Games"
+        ],
+        "requires": "|Ride - Epic Games|"
+    },
+    {
+        "name": "Ride Wit Me - Nelly ft. City Spud - Song Clear",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Ride Wit Me - Nelly ft. City Spud|"
+    },
+    {
+        "name": "Ride Wit Me - Nelly ft. City Spud - Song Start",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Ride Wit Me - Nelly ft. City Spud|"
+    },
+    {
+        "name": "Robbery - Juice WRLD - Song Clear",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Robbery - Juice WRLD|"
+    },
+    {
+        "name": "Robbery - Juice WRLD - Song Start",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Robbery - Juice WRLD|"
+    },
+    {
+        "name": "Rocket Man - Elton John - Song Clear",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Rocket Man - Elton John|"
+    },
+    {
+        "name": "Rocket Man - Elton John - Song Start",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Rocket Man - Elton John|"
+    },
+    {
+        "name": "Run It - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "R",
+            "Epic Games"
+        ],
+        "requires": "|Run It - Epic Games|"
+    },
+    {
+        "name": "Run It - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "R",
+            "Epic Games"
+        ],
+        "requires": "|Run It - Epic Games|"
+    },
+    {
+        "name": "Run It Up - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "R",
+            "Epic Games"
+        ],
+        "requires": "|Run It Up - Epic Games|"
+    },
+    {
+        "name": "Run It Up - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "R",
+            "Epic Games"
+        ],
+        "requires": "|Run It Up - Epic Games|"
+    },
+    {
+        "name": "Runamok - Tasty Bois (ft. Backchat) - Song Clear",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Runamok - Tasty Bois (ft. Backchat)|"
+    },
+    {
+        "name": "Runamok - Tasty Bois (ft. Backchat) - Song Start",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Runamok - Tasty Bois (ft. Backchat)|"
+    },
+    {
+        "name": "Runaway - WitchGang - Song Clear",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Runaway - WitchGang|"
+    },
+    {
+        "name": "Runaway - WitchGang - Song Start",
+        "category": [
+            "(Song List)",
+            "R"
+        ],
+        "requires": "|Runaway - WitchGang|"
+    },
+    {
+        "name": "S.O.M.P. - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|S.O.M.P. - Epic Games|"
+    },
+    {
+        "name": "S.O.M.P. - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|S.O.M.P. - Epic Games|"
+    },
+    {
+        "name": "Sa-Sen - MONT, Risa, Musashi - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Sa-Sen - MONT, Risa, Musashi|"
+    },
+    {
+        "name": "Sa-Sen - MONT, Risa, Musashi - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Sa-Sen - MONT, Risa, Musashi|"
+    },
+    {
+        "name": "Santeria - Sublime - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Santeria - Sublime|"
+    },
+    {
+        "name": "Santeria - Sublime - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Santeria - Sublime|"
+    },
+    {
+        "name": "Save Your Tears - The Weeknd - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Save Your Tears - The Weeknd|"
+    },
+    {
+        "name": "Save Your Tears - The Weeknd - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Save Your Tears - The Weeknd|"
+    },
+    {
+        "name": "Say It Proud - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Say It Proud - Epic Games|"
+    },
+    {
+        "name": "Say It Proud - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Say It Proud - Epic Games|"
+    },
+    {
+        "name": "Short Skirt/Long Jacket - Cake - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Short Skirt/Long Jacket - Cake|"
+    },
+    {
+        "name": "Short Skirt/Long Jacket - Cake - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Short Skirt/Long Jacket - Cake|"
+    },
+    {
+        "name": "Side To Side - Ariana Grande ft. Nicki Minaj - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Side To Side - Ariana Grande ft. Nicki Minaj|"
+    },
+    {
+        "name": "Side To Side - Ariana Grande ft. Nicki Minaj - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Side To Side - Ariana Grande ft. Nicki Minaj|"
+    },
+    {
+        "name": "Silly Bros - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Silly Bros - Epic Games|"
+    },
+    {
+        "name": "Silly Bros - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Silly Bros - Epic Games|"
+    },
+    {
+        "name": "Single Soon - Selena Gomez - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Single Soon - Selena Gomez|"
+    },
+    {
+        "name": "Single Soon - Selena Gomez - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Single Soon - Selena Gomez|"
+    },
+    {
+        "name": "Sky Surfer (Neon Rush Remix) - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Sky Surfer (Neon Rush Remix) - Epic Games|"
+    },
+    {
+        "name": "Sky Surfer (Neon Rush Remix) - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Sky Surfer (Neon Rush Remix) - Epic Games|"
+    },
+    {
+        "name": "Smells Like Teen Spirit - Nirvana - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Smells Like Teen Spirit - Nirvana|"
+    },
+    {
+        "name": "Smells Like Teen Spirit - Nirvana - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Smells Like Teen Spirit - Nirvana|"
+    },
+    {
+        "name": "Snow (Hey Oh) - Red Hot Chili Peppers - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Snow (Hey Oh) - Red Hot Chili Peppers|"
+    },
+    {
+        "name": "Snow (Hey Oh) - Red Hot Chili Peppers - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Snow (Hey Oh) - Red Hot Chili Peppers|"
+    },
+    {
+        "name": "Sorry - Justin Bieber - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Sorry - Justin Bieber|"
+    },
+    {
+        "name": "Sorry - Justin Bieber - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Sorry - Justin Bieber|"
+    },
+    {
+        "name": "Sour n Sweet - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Sour n Sweet - Epic Games|"
+    },
+    {
+        "name": "Sour n Sweet - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Sour n Sweet - Epic Games|"
+    },
+    {
+        "name": "Spies (Marshmello Remix) - Epic Games ft. Marshmello - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Spies (Marshmello Remix) - Epic Games ft. Marshmello|"
+    },
+    {
+        "name": "Spies (Marshmello Remix) - Epic Games ft. Marshmello - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Spies (Marshmello Remix) - Epic Games ft. Marshmello|"
+    },
+    {
+        "name": "Spies (Murda Beatz Remix) - Epic Games ft. Murda Beatz - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Spies (Murda Beatz Remix) - Epic Games ft. Murda Beatz|"
+    },
+    {
+        "name": "Spies (Murda Beatz Remix) - Epic Games ft. Murda Beatz - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Spies (Murda Beatz Remix) - Epic Games ft. Murda Beatz|"
+    },
+    {
+        "name": "Star Wars Main Theme/March Of The Resistance (Fortnite Arrangement) - John Williams & The London Symphony Orchestra - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Star Wars Main Theme/March Of The Resistance (Fortnite Arrangement) - John Williams & The London Symphony Orchestra|"
+    },
+    {
+        "name": "Star Wars Main Theme/March Of The Resistance (Fortnite Arrangement) - John Williams & The London Symphony Orchestra - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Star Wars Main Theme/March Of The Resistance (Fortnite Arrangement) - John Williams & The London Symphony Orchestra|"
+    },
+    {
+        "name": "Stick Season - Noah Kahan - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Stick Season - Noah Kahan|"
+    },
+    {
+        "name": "Stick Season - Noah Kahan - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Stick Season - Noah Kahan|"
+    },
+    {
+        "name": "Still Into You - Paramore - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Still Into You - Paramore|"
+    },
+    {
+        "name": "Still Into You - Paramore - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Still Into You - Paramore|"
+    },
+    {
+        "name": "Streets Ignite - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Streets Ignite - Epic Games|"
+    },
+    {
+        "name": "Streets Ignite - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Streets Ignite - Epic Games|"
+    },
+    {
+        "name": "Sunflower - Spider-Man Into The Spider-Verse - Post Malone w/ Swae Lee - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Sunflower - Spider-Man Into The Spider-Verse - Post Malone w/ Swae Lee|"
+    },
+    {
+        "name": "Sunflower - Spider-Man Into The Spider-Verse - Post Malone w/ Swae Lee - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Sunflower - Spider-Man Into The Spider-Verse - Post Malone w/ Swae Lee|"
+    },
+    {
+        "name": "Super Freak - Rick James - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Super Freak - Rick James|"
+    },
+    {
+        "name": "Super Freak - Rick James - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Super Freak - Rick James|"
+    },
+    {
+        "name": "Surround Sound - JID ft. 21 Savage & Baby Tate - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Surround Sound - JID ft. 21 Savage & Baby Tate|"
+    },
+    {
+        "name": "Surround Sound - JID ft. 21 Savage & Baby Tate - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Surround Sound - JID ft. 21 Savage & Baby Tate|"
+    },
+    {
+        "name": "Survive the Night - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Survive the Night - Epic Games|"
+    },
+    {
+        "name": "Survive the Night - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Survive the Night - Epic Games|"
+    },
+    {
+        "name": "Sweet But Psycho - Ava Max - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Sweet But Psycho - Ava Max|"
+    },
+    {
+        "name": "Sweet But Psycho - Ava Max - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Sweet But Psycho - Ava Max|"
+    },
+    {
+        "name": "Sweet Child O' Mine - Guns N' Roses - Song Clear",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Sweet Child O' Mine - Guns N' Roses|"
+    },
+    {
+        "name": "Sweet Child O' Mine - Guns N' Roses - Song Start",
+        "category": [
+            "(Song List)",
+            "S"
+        ],
+        "requires": "|Sweet Child O' Mine - Guns N' Roses|"
+    },
+    {
+        "name": "Sweet Victory - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Sweet Victory - Epic Games|"
+    },
+    {
+        "name": "Sweet Victory - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Sweet Victory - Epic Games|"
+    },
+    {
+        "name": "Swim Free - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Swim Free - Epic Games|"
+    },
+    {
+        "name": "Swim Free - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Swim Free - Epic Games|"
+    },
+    {
+        "name": "Switch Up - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Switch Up - Epic Games|"
+    },
+    {
+        "name": "Switch Up - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "S",
+            "Epic Games"
+        ],
+        "requires": "|Switch Up - Epic Games|"
+    },
+    {
+        "name": "t r a n s p a r e n t s o u l - WILLOW ft. Travis Barker - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|t r a n s p a r e n t s o u l - WILLOW ft. Travis Barker|"
+    },
+    {
+        "name": "t r a n s p a r e n t s o u l - WILLOW ft. Travis Barker - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|t r a n s p a r e n t s o u l - WILLOW ft. Travis Barker|"
+    },
+    {
+        "name": "Take Me Higher - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|Take Me Higher - Epic Games|"
+    },
+    {
+        "name": "Take Me Higher - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|Take Me Higher - Epic Games|"
+    },
+    {
+        "name": "Take My Breath - The Weeknd - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Take My Breath - The Weeknd|"
+    },
+    {
+        "name": "Take My Breath - The Weeknd - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Take My Breath - The Weeknd|"
+    },
+    {
+        "name": "Take On Me - a-ha - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Take On Me - a-ha|"
+    },
+    {
+        "name": "Take On Me - a-ha - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Take On Me - a-ha|"
+    },
+    {
+        "name": "The Abominable - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Abominable - Epic Games|"
+    },
+    {
+        "name": "The Abominable - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Abominable - Epic Games|"
+    },
+    {
+        "name": "the boy is mine - Ariana Grande - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|the boy is mine - Ariana Grande|"
+    },
+    {
+        "name": "the boy is mine - Ariana Grande - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|the boy is mine - Ariana Grande|"
+    },
+    {
+        "name": "The Claw - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Claw - Epic Games|"
+    },
+    {
+        "name": "The Claw - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Claw - Epic Games|"
+    },
+    {
+        "name": "The Diary Of Jane - Breaking Benjamin - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|The Diary Of Jane - Breaking Benjamin|"
+    },
+    {
+        "name": "The Diary Of Jane - Breaking Benjamin - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|The Diary Of Jane - Breaking Benjamin|"
+    },
+    {
+        "name": "The Emptiness Machine - Linkin Park - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|The Emptiness Machine - Linkin Park|"
+    },
+    {
+        "name": "The Emptiness Machine - Linkin Park - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|The Emptiness Machine - Linkin Park|"
+    },
+    {
+        "name": "The Future Me - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Future Me - Epic Games|"
+    },
+    {
+        "name": "The Future Me - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Future Me - Epic Games|"
+    },
+    {
+        "name": "The Hand That Feeds - Nine Inch Nails - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|The Hand That Feeds - Nine Inch Nails|"
+    },
+    {
+        "name": "The Hand That Feeds - Nine Inch Nails - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|The Hand That Feeds - Nine Inch Nails|"
+    },
+    {
+        "name": "The Hunting Ground - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Hunting Ground - Epic Games|"
+    },
+    {
+        "name": "The Hunting Ground - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Hunting Ground - Epic Games|"
+    },
+    {
+        "name": "The Last Cavallard - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Last Cavallard - Epic Games|"
+    },
+    {
+        "name": "The Last Cavallard - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Last Cavallard - Epic Games|"
+    },
+    {
+        "name": "The Night Porter - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Night Porter - Epic Games|"
+    },
+    {
+        "name": "The Night Porter - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Night Porter - Epic Games|"
+    },
+    {
+        "name": "The Search - NF - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|The Search - NF|"
+    },
+    {
+        "name": "The Search - NF - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|The Search - NF|"
+    },
+    {
+        "name": "The Spirit Realm - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Spirit Realm - Epic Games|"
+    },
+    {
+        "name": "The Spirit Realm - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|The Spirit Realm - Epic Games|"
+    },
+    {
+        "name": "The Way I Are - Timbaland ft. Keri Hilson & D.O.E. - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|The Way I Are - Timbaland ft. Keri Hilson & D.O.E.|"
+    },
+    {
+        "name": "The Way I Are - Timbaland ft. Keri Hilson & D.O.E. - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|The Way I Are - Timbaland ft. Keri Hilson & D.O.E.|"
+    },
+    {
+        "name": "This Is How We Do It - Montell Jordan - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|This Is How We Do It - Montell Jordan|"
+    },
+    {
+        "name": "This Is How We Do It - Montell Jordan - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|This Is How We Do It - Montell Jordan|"
+    },
+    {
+        "name": "Through The Fire and Flames - DragonForce - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Through The Fire and Flames - DragonForce|"
+    },
+    {
+        "name": "Through The Fire and Flames - DragonForce - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Through The Fire and Flames - DragonForce|"
+    },
+    {
+        "name": "Timeless - WitchGang - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Timeless - WitchGang|"
+    },
+    {
+        "name": "Timeless - WitchGang - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Timeless - WitchGang|"
+    },
+    {
+        "name": "Touch the Sun - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|Touch the Sun - Epic Games|"
+    },
+    {
+        "name": "Touch the Sun - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|Touch the Sun - Epic Games|"
+    },
+    {
+        "name": "Toxicity - System Of A Down - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Toxicity - System Of A Down|"
+    },
+    {
+        "name": "Toxicity - System Of A Down - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Toxicity - System Of A Down|"
+    },
+    {
+        "name": "Turn Up - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|Turn Up - Epic Games|"
+    },
+    {
+        "name": "Turn Up - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "T",
+            "Epic Games"
+        ],
+        "requires": "|Turn Up - Epic Games|"
+    },
+    {
+        "name": "Tusa - Karol G ft. Nicki Minaj - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Tusa - Karol G ft. Nicki Minaj|"
+    },
+    {
+        "name": "Tusa - Karol G ft. Nicki Minaj - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|Tusa - Karol G ft. Nicki Minaj|"
+    },
+    {
+        "name": "tv off - Kendrick Lamar ft. Lefty Gunplay - Song Clear",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|tv off - Kendrick Lamar ft. Lefty Gunplay|"
+    },
+    {
+        "name": "tv off - Kendrick Lamar ft. Lefty Gunplay - Song Start",
+        "category": [
+            "(Song List)",
+            "T"
+        ],
+        "requires": "|tv off - Kendrick Lamar ft. Lefty Gunplay|"
+    },
+    {
+        "name": "Unsainted - Slipknot - Song Clear",
+        "category": [
+            "(Song List)",
+            "U"
+        ],
+        "requires": "|Unsainted - Slipknot|"
+    },
+    {
+        "name": "Unsainted - Slipknot - Song Start",
+        "category": [
+            "(Song List)",
+            "U"
+        ],
+        "requires": "|Unsainted - Slipknot|"
+    },
+    {
+        "name": "Up From The Bottom - Linkin Park - Song Clear",
+        "category": [
+            "(Song List)",
+            "U"
+        ],
+        "requires": "|Up From The Bottom - Linkin Park|"
+    },
+    {
+        "name": "Up From The Bottom - Linkin Park - Song Start",
+        "category": [
+            "(Song List)",
+            "U"
+        ],
+        "requires": "|Up From The Bottom - Linkin Park|"
+    },
+    {
+        "name": "Uptown Funk - Mark Ronson ft. Bruno Mars - Song Clear",
+        "category": [
+            "(Song List)",
+            "U"
+        ],
+        "requires": "|Uptown Funk - Mark Ronson ft. Bruno Mars|"
+    },
+    {
+        "name": "Uptown Funk - Mark Ronson ft. Bruno Mars - Song Start",
+        "category": [
+            "(Song List)",
+            "U"
+        ],
+        "requires": "|Uptown Funk - Mark Ronson ft. Bruno Mars|"
+    },
+    {
+        "name": "vampire - Olivia Rodrigo - Song Clear",
+        "category": [
+            "(Song List)",
+            "V"
+        ],
+        "requires": "|vampire - Olivia Rodrigo|"
+    },
+    {
+        "name": "vampire - Olivia Rodrigo - Song Start",
+        "category": [
+            "(Song List)",
+            "V"
+        ],
+        "requires": "|vampire - Olivia Rodrigo|"
+    },
+    {
+        "name": "Way Too Fast - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "W",
+            "Epic Games"
+        ],
+        "requires": "|Way Too Fast - Epic Games|"
+    },
+    {
+        "name": "Way Too Fast - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "W",
+            "Epic Games"
+        ],
+        "requires": "|Way Too Fast - Epic Games|"
+    },
+    {
+        "name": "We Like To Party (The Vengabus) - Vengaboys - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|We Like To Party (The Vengabus) - Vengaboys|"
+    },
+    {
+        "name": "We Like To Party (The Vengabus) - Vengaboys - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|We Like To Party (The Vengabus) - Vengaboys|"
+    },
+    {
+        "name": "Welcome to Paradise - Green Day - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Welcome to Paradise - Green Day|"
+    },
+    {
+        "name": "Welcome to Paradise - Green Day - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Welcome to Paradise - Green Day|"
+    },
+    {
+        "name": "Welcome To The Jungle - Guns N' Roses - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Welcome To The Jungle - Guns N' Roses|"
+    },
+    {
+        "name": "Welcome To The Jungle - Guns N' Roses - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Welcome To The Jungle - Guns N' Roses|"
+    },
+    {
+        "name": "Wellerman - Sea Shanty - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Wellerman - Sea Shanty|"
+    },
+    {
+        "name": "Wellerman - Sea Shanty - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Wellerman - Sea Shanty|"
+    },
+    {
+        "name": "What Do You Mean - Justin Bieber - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|What Do You Mean - Justin Bieber|"
+    },
+    {
+        "name": "What Do You Mean - Justin Bieber - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|What Do You Mean - Justin Bieber|"
+    },
+    {
+        "name": "What I Got - Sublime - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|What I Got - Sublime|"
+    },
+    {
+        "name": "What I Got - Sublime - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|What I Got - Sublime|"
+    },
+    {
+        "name": "What's My Age Again? - blink-182 - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|What's My Age Again? - blink-182|"
+    },
+    {
+        "name": "What's My Age Again? - blink-182 - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|What's My Age Again? - blink-182|"
+    },
+    {
+        "name": "When I Come Around - Green Day - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|When I Come Around - Green Day|"
+    },
+    {
+        "name": "When I Come Around - Green Day - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|When I Come Around - Green Day|"
+    },
+    {
+        "name": "When I Let the Music Play - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "W",
+            "Epic Games"
+        ],
+        "requires": "|When I Let the Music Play - Epic Games|"
+    },
+    {
+        "name": "When I Let the Music Play - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "W",
+            "Epic Games"
+        ],
+        "requires": "|When I Let the Music Play - Epic Games|"
+    },
+    {
+        "name": "Where My Wookies At? - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "W",
+            "Epic Games"
+        ],
+        "requires": "|Where My Wookies At? - Epic Games|"
+    },
+    {
+        "name": "Where My Wookies At? - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "W",
+            "Epic Games"
+        ],
+        "requires": "|Where My Wookies At? - Epic Games|"
+    },
+    {
+        "name": "Wherever I May Roam - Metallica - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Wherever I May Roam - Metallica|"
+    },
+    {
+        "name": "Wherever I May Roam - Metallica - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Wherever I May Roam - Metallica|"
+    },
+    {
+        "name": "Who Let The Dogs Out - Baha Men - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Who Let The Dogs Out - Baha Men|"
+    },
+    {
+        "name": "Who Let The Dogs Out - Baha Men - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Who Let The Dogs Out - Baha Men|"
+    },
+    {
+        "name": "Wild Ones - Flo Rida ft. Sia - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Wild Ones - Flo Rida ft. Sia|"
+    },
+    {
+        "name": "Wild Ones - Flo Rida ft. Sia - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Wild Ones - Flo Rida ft. Sia|"
+    },
+    {
+        "name": "Winterfest Wish - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "W",
+            "Epic Games"
+        ],
+        "requires": "|Winterfest Wish - Epic Games|"
+    },
+    {
+        "name": "Winterfest Wish - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "W",
+            "Epic Games"
+        ],
+        "requires": "|Winterfest Wish - Epic Games|"
+    },
+    {
+        "name": "Woman - Doja Cat - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Woman - Doja Cat|"
+    },
+    {
+        "name": "Woman - Doja Cat - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Woman - Doja Cat|"
+    },
+    {
+        "name": "Work Work - Britney Spears - Song Clear",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Work Work - Britney Spears|"
+    },
+    {
+        "name": "Work Work - Britney Spears - Song Start",
+        "category": [
+            "(Song List)",
+            "W"
+        ],
+        "requires": "|Work Work - Britney Spears|"
+    },
+    {
+        "name": "XO Tour Llif3 - Lil Uzi Vert - Song Clear",
+        "category": [
+            "(Song List)",
+            "X"
+        ],
+        "requires": "|XO Tour Llif3 - Lil Uzi Vert|"
+    },
+    {
+        "name": "XO Tour Llif3 - Lil Uzi Vert - Song Start",
+        "category": [
+            "(Song List)",
+            "X"
+        ],
+        "requires": "|XO Tour Llif3 - Lil Uzi Vert|"
+    },
+    {
+        "name": "YOU DON'T KNOW WHAT YOU'VE GOT - blink-182 - Song Clear",
+        "category": [
+            "(Song List)",
+            "Y"
+        ],
+        "requires": "|YOU DON'T KNOW WHAT YOU'VE GOT - blink-182|"
+    },
+    {
+        "name": "YOU DON'T KNOW WHAT YOU'VE GOT - blink-182 - Song Start",
+        "category": [
+            "(Song List)",
+            "Y"
+        ],
+        "requires": "|YOU DON'T KNOW WHAT YOU'VE GOT - blink-182|"
+    },
+    {
+        "name": "You Oughta Know - Alanis Morissette - Song Clear",
+        "category": [
+            "(Song List)",
+            "Y"
+        ],
+        "requires": "|You Oughta Know - Alanis Morissette|"
+    },
+    {
+        "name": "You Oughta Know - Alanis Morissette - Song Start",
+        "category": [
+            "(Song List)",
+            "Y"
+        ],
+        "requires": "|You Oughta Know - Alanis Morissette|"
+    },
+    {
+        "name": "You're All Mine - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "Y",
+            "Epic Games"
+        ],
+        "requires": "|You're All Mine - Epic Games|"
+    },
+    {
+        "name": "You're All Mine - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "Y",
+            "Epic Games"
+        ],
+        "requires": "|You're All Mine - Epic Games|"
+    },
+    {
+        "name": "Young, Wild & Free - Snoop Dogg & Wiz Khalifa - Song Clear",
+        "category": [
+            "(Song List)",
+            "Y"
+        ],
+        "requires": "|Young, Wild & Free - Snoop Dogg & Wiz Khalifa|"
+    },
+    {
+        "name": "Young, Wild & Free - Snoop Dogg & Wiz Khalifa - Song Start",
+        "category": [
+            "(Song List)",
+            "Y"
+        ],
+        "requires": "|Young, Wild & Free - Snoop Dogg & Wiz Khalifa|"
+    },
+    {
+        "name": "Youngblood - 5 Seconds Of Summer - Song Clear",
+        "category": [
+            "(Song List)",
+            "Y"
+        ],
+        "requires": "|Youngblood - 5 Seconds Of Summer|"
+    },
+    {
+        "name": "Youngblood - 5 Seconds Of Summer - Song Start",
+        "category": [
+            "(Song List)",
+            "Y"
+        ],
+        "requires": "|Youngblood - 5 Seconds Of Summer|"
+    },
+    {
+        "name": "Your Love (9pm) - ATB, Topic, A7S - Song Clear",
+        "category": [
+            "(Song List)",
+            "Y"
+        ],
+        "requires": "|Your Love (9pm) - ATB, Topic, A7S|"
+    },
+    {
+        "name": "Your Love (9pm) - ATB, Topic, A7S - Song Start",
+        "category": [
+            "(Song List)",
+            "Y"
+        ],
+        "requires": "|Your Love (9pm) - ATB, Topic, A7S|"
+    },
+    {
+        "name": "Your Universe - Epic Games - Song Clear",
+        "category": [
+            "(Song List)",
+            "Y",
+            "Epic Games"
+        ],
+        "requires": "|Your Universe - Epic Games|"
+    },
+    {
+        "name": "Your Universe - Epic Games - Song Start",
+        "category": [
+            "(Song List)",
+            "Y",
+            "Epic Games"
+        ],
+        "requires": "|Your Universe - Epic Games|"
+    },
+    {
+        "name": "Zombie - The Cranberries - Song Clear",
+        "category": [
+            "(Song List)",
+            "Z"
+        ],
+        "requires": "|Zombie - The Cranberries|"
+    },
+    {
+        "name": "Zombie - The Cranberries - Song Start",
+        "category": [
+            "(Song List)",
+            "Z"
+        ],
+        "requires": "|Zombie - The Cranberries|"
+    }
+]
